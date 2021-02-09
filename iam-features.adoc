@@ -2,7 +2,7 @@
 
 - - -
 
-=== *Suitability*
+== *Suitability*
 
 ==== Enterprise: Employee
 
@@ -26,7 +26,7 @@ Management of Identities in the in Higher  Education. Requires all types of  ide
 
 - - -
 
-=== *Architecture*
+== *Architecture*
 
 ==== Overall System Architecture
 
