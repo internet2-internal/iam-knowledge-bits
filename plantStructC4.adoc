@@ -14,4 +14,4 @@ https://crashedmind.github.io/PlantUMLHitchhikersGuide/
 http://plantuml.com/guide
  <= Plantuml Guide in PDF +
  https://forum.plantuml.net/5852/data-flow-diagrams
- <= data flow diagrams using dot (layer under plantuml) +
+ <= data flow diagrams using Graphviz dot (layer under plantuml) +
