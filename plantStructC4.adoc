@@ -12,7 +12,7 @@ Opens with a one-arrow UML sequence diagram in text form
  Bob -> Alice : hello
  @enduml
  
-Shows the graphic form at the bottom of the form
+Shows the graphic form below the text entry area
 
 
 
