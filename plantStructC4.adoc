@@ -19,6 +19,8 @@ image::images/simple-00.png[]
 - - -
 *Additional References*
 
+http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000
+ <= Online PlantUML Server
 https://plantuml.com/
  <= home page, PlantUML +
 https://crashedmind.github.io/PlantUMLHitchhikersGuide/
