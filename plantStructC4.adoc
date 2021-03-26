@@ -17,6 +17,8 @@ Shows the graphic form (png) below the text entry area
 image::images/simple-00.png[]
 
 - - -
+*Additional References*
+
 https://plantuml.com/
  <= home page, PlantUML +
 https://crashedmind.github.io/PlantUMLHitchhikersGuide/
