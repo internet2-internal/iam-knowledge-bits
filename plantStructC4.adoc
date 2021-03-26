@@ -16,6 +16,8 @@ Shows the graphic form (png) below the text entry area
 
 image::images/simple-00.png[]
 
+Exercise 1: Add a reply from Alice to Bob
+
 - - -
 *Additional References*
 
