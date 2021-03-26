@@ -14,17 +14,9 @@ Opens with a one-arrow UML sequence diagram in text form
  
 Shows the graphic form (png) below the text entry area
 
+image::images/simple-01.png[]
 
-
-PlantUML version 1.2021.4beta2(Unknown compile time)
-(GPL source distribution)
-Java Runtime: Java(TM) SE Runtime Environment
-JVM: Java HotSpot(TM) 64-Bit Server VM
-Default Encoding: UTF-8
-Language: en
-Country: US
---></g></svg>
-
+- - -
 https://plantuml.com/
  <= home page, PlantUML +
 https://crashedmind.github.io/PlantUMLHitchhikersGuide/
