@@ -39,7 +39,7 @@ https://forum.plantuml.net/5852/data-flow-diagrams
  
  - - -
  
- ===== Advance to C4 model construction with Structurizr
+===== Advance to C4 model construction with Structurizr
  
- https://github.com/structurizr/cli/blob/master/docs/getting-started.md
+https://github.com/structurizr/cli/blob/master/docs/getting-started.md
   <= Structurizr getting started page +
