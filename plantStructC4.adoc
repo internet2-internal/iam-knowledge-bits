@@ -6,7 +6,7 @@
 
 
 https://plantuml.com/
- <= home page, Plantuml +
+ <= home page, PlantUML +
 https://plantuml.com/link
  <= how to include hyperlinks in PlantUML diagrams +
 https://crashedmind.github.io/PlantUMLHitchhikersGuide/
