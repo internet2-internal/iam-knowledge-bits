@@ -14,7 +14,7 @@ Opens with a one-arrow UML sequence diagram in text form
  
 Shows the graphic form (png) below the text entry area
 
-image::images/simple-01.png[]
+image::images/simple-00.png[]
 
 - - -
 https://plantuml.com/
