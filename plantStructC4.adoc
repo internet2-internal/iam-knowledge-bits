@@ -44,3 +44,5 @@ https://forum.plantuml.net/5852/data-flow-diagrams
  
 https://github.com/structurizr/cli/blob/master/docs/getting-started.md
   <= Structurizr getting started page +
+https://github.com/structurizr/dsl/blob/master/docs/language-reference.md
+ <= Structurizr DSL (Domain Specific Language) Reference Manual
