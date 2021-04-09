@@ -1,12 +1,22 @@
-=== Person Identifiers
+== Person Identifiers
 
-personIdentifiers.adoc
+:Date:      2021-04-09
+:Revision:  01
+:SelfLink:  https://github.internet2.edu/api-schema/person
+:Editor:    Keith Hazelton
+:Email:     hazelton@internet2.edu
 
-- - -
-_2021-03-31 12:44 SIWG meeting on person identifiers_
+[INFO]
+====
+Revision: {Revision}, ({Date}) +
+Self-link: {SelfLink} +
+Editor: {Editor}, {Email}
+====
 
-Person identifier handling in
-COm, Grpr, mP, LDAP, AD
+==== Issues and Observations
+
+*Person identifier handling in
+COmanage, Grouper, midPoint, LDAP, and AD
 
 identifier characteristics: Definitive statement for HE and Research: https://wiki.shibboleth.net/confluence/display/CONCEPT/NameIdentifiers
 
