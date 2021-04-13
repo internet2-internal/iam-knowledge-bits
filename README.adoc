@@ -1,3 +1,5 @@
 # iam-knowledgebase
 
 link:iam-features.adoc[IAM Features]
+
+link:identifier-guidance.adoc[Draft Identifier Guidance]
