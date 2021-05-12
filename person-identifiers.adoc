@@ -22,12 +22,12 @@ identifier characteristics: Definitive statement for HE and Research: https://wi
 
 . unique across the IdPs population Y/N
 
-G does have its own internal-only identifier
-  identifier is a tuple, sourceID + personID from that source
-  enter ePPN, or link in email for new ppl being added
-  id to label person in system, but also identifiers for looking them up: email, name,....LoginID
-  id and identifier (anything that can uniquely identify a person
-  Grouper external users is where the ePPN for a new member
+~ does have its own internal-only identifier +
+~  identifier is a tuple, sourceID + personID from that source +
+~  enter ePPN, or link in email for new ppl being added +
+~  id to label person in system, but also identifiers for looking them up: email, name,....LoginID +
+~  id and identifier (anything that can uniquely identify a person +
+~  Grouper external users is where the ePPN for a new member +
   
 COm: In general, a multi-values list of identifiers paired with a source identifier; there is a non-shared internal ID
   Grouper: 
