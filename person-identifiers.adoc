@@ -31,7 +31,8 @@ identifier characteristics: Definitive statement for HE and Research: https://wi
 ~  id and identifier (anything that can uniquely identify a person +
 ~  Grouper external users is where the ePPN for a new member +
   
-COm: In general, a multi-values list of identifiers paired with a source identifier; there is a non-shared internal ID
+*COmanage* 
+  In general, a multi-values list of identifiers paired with a source identifier; there is a non-shared internal ID
   Grouper: 
   
   Refereence ID: two match modes: Match up front; config. COmanage to match based on RefID. registry gets a ref id, and stores it 
