@@ -2,4 +2,6 @@
 
 link:iam-features.adoc[IAM Features]
 
+link:iam-functions-list.adoc[IAM Functions List]
+
 link:identifier-guidance.adoc[Draft Identifier Guidance]
