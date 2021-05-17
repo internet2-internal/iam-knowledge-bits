@@ -47,6 +47,7 @@ provisioning, deprovisioning +
 messaging and api integration with connected apps & services, app integration +
 batch reconciliation, near real time sync between registry and connected systems +
 auditing, logging, reporting, attestation +
+service provider onboarding and configuration +
 
 - - -
 
