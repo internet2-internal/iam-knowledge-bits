@@ -14,6 +14,7 @@ self-service identity management, credential binding, password management, profi
 consent and privacy protection
 
 support for multiple identity records (and credentials) for a single person
+
 - - -
 
 *IAM Capabilities*
@@ -40,13 +41,15 @@ batch reconciliation, near real time sync between registry and connected systems
 auditing, logging, reporting, attestation
 
 - - -
+
 *Data Management*
 
 directory services
 IAM data dictionary
 identity and entitlement data access 
 
-- --
+- - -
+
 *The ...ities*
 
 scalability reliability, performance, security, maintainability, other ...ities
