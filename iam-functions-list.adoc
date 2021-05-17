@@ -3,19 +3,20 @@
 *User management, user concerns*
 
 identity registration, enrollment +
-IdP of last resort +
+idp discovery and selection
+idp of last resort +
 identity proofing +
 credentialing +
+credential binding + 
 account validation +
 attribute verification +
-
 identity resolution +
-progressive profiling +
+
 
 self-service identity management + 
-credential binding + 
 password management + 
-profiling + 
+profiling +
+progressive profiling +
 preferences + 
 account linking +
 
@@ -39,8 +40,8 @@ lifecycle transitions definition and admin +
 service accounts +
 apps, services as credentialed agents for invoking other services, apis +
 
-API management +
-API access to all IAM functionality +
+api management +
+api access to all IAM functionality +
 api authNZ, registry, gateway, specifications, style guidelines +
 
 provisioning, deprovisioning +
