@@ -24,7 +24,7 @@ support for multiple identity records (and credentials) for a single person
 
 - - -
 
-*IAM Capabilities*
+*Native IAM Capabilities*
 
 multiple AuthN sources and styles, (local SSO, social, federated, protocol gateways) +
 password and MFA management +
