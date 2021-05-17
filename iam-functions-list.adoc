@@ -3,6 +3,7 @@
 *User management, user concerns*
 
 identity registration, enrollment +
+IdP of last resort +
 identity proofing +
 credentialing +
 account validation +
