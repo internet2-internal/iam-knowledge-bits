@@ -2,7 +2,7 @@
 
 === Diagramming IAM with PlantUML, Structurizr, Dot, and C4 models
 
-==== Plantuml, Structurizr How-to on Mac
+==== Plantuml, Structurizr Hands-on with Mac
 - - -
 *brew install structurizr-cli*
 
