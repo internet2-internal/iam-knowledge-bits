@@ -20,6 +20,8 @@ link:file/workspace.dsl[workspace.dsl]
 
 output file is 'structurizr-SystemContext.puml'
 
+link:file/structurizr-SystemContext.puml[structurizr-SystemContext.puml]
+
 *install graphvis, plantuml from homebrew* +
 
 ```
