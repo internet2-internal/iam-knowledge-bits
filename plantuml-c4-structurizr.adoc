@@ -10,7 +10,9 @@
 brew install structurizr-cli
 ```
 
-*use structuralizr-cli to transform structurizr domain-specific language ([workspace.dsl](workspace.dsl)) to PlantUML format*
+*use structuralizr-cli to transform structurizr domain-specific language (.dsl) to PlantUML format*
+
+[workspace.dsl]
 
 ```
 ./structurizr.sh export -workspace ~/opt/_adoc/non.adoc/workspace.dsl -format plantuml
