@@ -35,6 +35,8 @@ plantuml structurizr-SystemContext.puml
 ```
 *rendered graphic file is 'structurizr-SystemContext.png'*
 
+image::image/structurizr-SystemContext.png[]
+
 *quick view of the rendered png file*
 ```
 qlmanage -p structurizr-SystemContext.png
