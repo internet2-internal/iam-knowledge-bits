@@ -3,7 +3,7 @@
 === Diagramming IAM with PlantUML, Structurizr, Dot, and C4 models
 
 === Plantuml, Structurizr How-to on Mac
-
+- - -
 *brew install structurizr-cli*
 
 ```
@@ -36,10 +36,9 @@ plantuml structurizr-SystemContext.puml
 qlmanage -p structurizr-SystemContext.png
 ```
  <= open png for preview on Mac +
-
 - - -
 
-==== Online, no installation required
+==== Online version, no installation required
 
 Open Online PlantUML Server: http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000 
 
