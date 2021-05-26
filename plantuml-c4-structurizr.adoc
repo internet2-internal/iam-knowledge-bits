@@ -44,7 +44,7 @@ qlmanage -p structurizr-SystemContext.png
 ```
 - - -
 
-==== Online version, no installation required
+==== PlantUML Server Online, no installation required
 
 Open Online PlantUML Server: http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000 
 
