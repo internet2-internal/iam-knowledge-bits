@@ -35,7 +35,7 @@ plantuml structurizr-SystemContext.puml
 ```
 *rendered graphic file is 'structurizr-SystemContext.png'*
 
-image::images/structurizr-SystemContext.png[]
+image::images/structurizr-SystemContext.png[role="related thumb right"]
 
 *quick view of the rendered png file*
 ```
