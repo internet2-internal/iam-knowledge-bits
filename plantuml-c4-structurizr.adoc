@@ -35,7 +35,6 @@ plantuml structurizr-SystemContext.puml
 ```
 qlmanage -p structurizr-SystemContext.png
 ```
- <= open png for preview on Mac
 - - -
 
 ==== Online version, no installation required
