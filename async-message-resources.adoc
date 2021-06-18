@@ -1,6 +1,7 @@
 # Async Message Resoources
 
-
+http://docs.oasis-open.org/amqp/core/v1.0/amqp-core-complete-v1.0.pdf
+ <= AMQP Core Complete v1.0 (pdf)
 https://rabbitmq.com/download.html
  <= download and install page +
 https://github.com/rabbitmq/rabbitmq-server
@@ -14,8 +15,6 @@ https://rabbitmq.com/reliability.html
 https://rabbitmq.com/queues.html
  <= +
 https://qpid.apache.org/index.html
- <= +
-amqp-core-complete-v1.0.pdf +
  <= +
 https://ably.com/topic/intro-to-amqp-1-0
  <= +
