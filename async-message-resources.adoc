@@ -1,4 +1,4 @@
-# Async Message Resoources
+# Async Message Resources
 
 http://docs.oasis-open.org/amqp/core/v1.0/amqp-core-complete-v1.0.pdf 
  <= AMQP Core Complete v1.0 (pdf) +
