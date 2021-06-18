@@ -21,6 +21,8 @@ https://rabbitmq.com/queues.html
 #### Apache QPID
 https://qpid.apache.org/index.html
  <= +
+https://github.com/amqphub/quarkus-qpid-jms-quickstart
+ <= +
  
 #### Intros and Tutorials
 https://ably.com/topic/intro-to-amqp-1-0
