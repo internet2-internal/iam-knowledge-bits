@@ -17,14 +17,17 @@ https://rabbitmq.com/configure.html
  <= +
 https://rabbitmq.com/queues.html
  <= +
+ 
 ### Apache QPID
 https://qpid.apache.org/index.html
  <= +
+ 
 ### Intros and Tutorials
 https://ably.com/topic/intro-to-amqp-1-0
  <= +
 https://jstobigdata.com/rabbitmq/complete-rabbitmq-tutorial-in-java/
  <= +
+ 
 ### Challenges: Ordering of Event
 https://medium.com/baseds/ordering-distributed-events-29c1dd9d1eff
  <= + 
