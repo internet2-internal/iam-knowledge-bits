@@ -2,6 +2,8 @@
 
 === Lab bench version for importing guests from LDAP
 
-` Populate a 389 DS LDAP with 4 guests from a provided LDIF file, guest.ldif
-` Define a midPoint LDAP resource and configure it to link to the just-created LDAP server
-` Set up a task to import the guests
+` Populate a 389 DS LDAP with 4 guests from a provided LDIF file, guest.ldif +
+` Define a midPoint LDAP resource and configure it to link to the just-created LDAP server +
+` Set up a task to import the guests +
+
+
