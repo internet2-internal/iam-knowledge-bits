@@ -4,6 +4,6 @@
 
 ` Populate a 389 DS LDAP with 4 guests from a provided LDIF file, link:file/guest.ldif[guest.ldif] +
 ` Define a midPoint link:file/guestLdap.xml[LDAP resource] and configure it to link to the just-created LDAP server +
-` Configure a link:file/xx.xml[task] to import the guests +
+` Configure a link:images/importGuests.png[task] to import the guests +
 
 
