@@ -41,7 +41,7 @@ ProxyPass /midpoint ajp://localhost:9090/midpoint secret=s3cr3t timeout=2400 ret
 </modules>...
 ----
 
-** Set authentication via Shibboleth in the flexible authentication section of SecurityPolicy.xml. Include the following in the list of <sequence> statements that follow after </modules>
+** Set Shibboleth as the authentication method for the midPoint admin GUI. Include the following in the list of <sequence> statements that follow after </modules> in the flexible authentication section of SecurityPolicy.xml.
 
 [source,xml]
 ----
