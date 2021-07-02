@@ -3,6 +3,8 @@
 All that’s needful
 
 . Protect the admin GUI with shib
+.. Edit .../midpoint.conf.auth.shibboleth to match this file: https://github.internet2.edu/docker/midPoint_container/blob/master/container_files/httpd/conf/midpoint.conf.auth.shibboleth
+
 . mP sec pol: HTTP header module to use REMOTE_USER
 
 ### Links to documentation
