@@ -1,7 +1,8 @@
 ### Protecting midPoint with Shibboleth: Proper configuration
 
-* Protect the admin GUI with shib
-** Edit ...container_files/httpd/conf/midpoint.conf.auth.shibbolethmidpoint.conf.auth.shibboleth to match this 
+* Protect the admin GUI with shib +
+Edit ...container_files/httpd/conf/midpoint.conf.auth.shibbolethmidpoint.conf.auth.shibboleth to match the following
+
 [source,xml]
 ----
 Timeout 2400
@@ -26,7 +27,9 @@ ProxyPass /midpoint ajp://localhost:9090/midpoint secret=s3cr3t timeout=2400 ret
 </Location>
 ----
 
-** Set the user name header to REMOTE_USER: Edit .../midpoint_server/container_files/mp-home/post-initial-objects/securityPolicy/000-security-policy.xml
+* Set the user name header to REMOTE_USER +
+Edit .../midpoint_server/container_files/mp-home/post-initial-objects/securityPolicy/000-security-policy.xml
+
 [source,xml]
 ----
 <modules>
@@ -39,7 +42,8 @@ ProxyPass /midpoint ajp://localhost:9090/midpoint secret=s3cr3t timeout=2400 ret
 </modules>...
 ----
 
-** Set Shibboleth as the authentication method for the midPoint admin GUI. Include the following in the list of <sequence> statements that follow after </modules> in the flexible authentication section of the above file.
+* Set Shibboleth as the authentication method for the midPoint admin GUI +
+Edit the above file to include the below in the list of <sequence> statements that follow after </modules>
 
 [source,xml]
 ----
