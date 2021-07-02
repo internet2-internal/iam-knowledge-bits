@@ -47,22 +47,22 @@ Edit the above file to include the below in the list of <sequence> statements th
 
 [source,xml]
 ----
-        <sequence>
-            <name>admin-gui-default</name>
-            <description>
-                Special GUI authentication sequence using Shibboleth SP
-            </description>
-            <channel>
-                <channelId>http://midpoint.evolveum.com/xml/ns/public/common/channels-3#user</channelId>
-                <default>true</default>
-                <urlSuffix>shib</urlSuffix>
-            </channel>
-            <module>
-                <name>httpHeader</name>
-                <order>30</order>
-                <necessity>sufficient</necessity>
-            </module>
-        </sequence>
+<sequence>
+    <name>admin-gui-default</name>
+    <description>
+        Default GUI authentication sequence.
+    </description>
+    <channel>
+        <channelId>http://midpoint.evolveum.com/xml/ns/public/common/channels-3#user</channelId>
+        <default>true</default>
+        <urlSuffix>gui-default</urlSuffix>
+    </channel>
+    <module>
+        <name>internalLoginForm</name>
+        <order>30</order>
+        <necessity>sufficient</necessity>
+    </module>
+</sequence>
 ----
 
 
