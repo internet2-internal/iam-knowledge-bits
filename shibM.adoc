@@ -1,6 +1,7 @@
 ### Protecting midPoint with Shibboleth: Proper configuration
 
 All that’s needful
+
 . Protect the admin GUI with shib
 . mP sec pol: HTTP header module to use REMOTE_USER
 
