@@ -1,0 +1,13 @@
+https://docs.evolveum.com/midpoint/reference/security/authentication/flexible-authentication <= Flexible AuthN
+
+https://docs.evolveum.com/midpoint/reference/security/authentication/flexible-authentication/configuration/ <= Flexible AuthN Configuration
+
+https://spaces.at.internet2.edu/display/MID/Shibboleth+demo <= Shibboleth Demo
+
+https://spaces.at.internet2.edu/display/MID/Grouper+integration+demo#Grouperintegrationdemo-SwitchingmidPointauthenticationtoShibboleth(optional) <= Switching midPoint authentication to Shibboleth (optional)
+
+https://docs.evolveum.com/midpoint/reference/security/authentication/flexible-authentication/configuration/ <= Security Policy Example from Evolveum
+
+Another crucial file: https://github.internet2.edu/docker/midPoint_container/blob/master/container_files/httpd/conf/midpoint.conf.auth.shibboleth 
+
+This file seems questionable: https://docs.evolveum.com/midpoint/devel/design/shibboleth-integration/
