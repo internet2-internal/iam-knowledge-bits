@@ -1,4 +1,4 @@
-### Protecting midPoint with Shibboleth: Proper configuration
+### Configure midPoint to protecting its GUI with Shibboleth
 
 * Protect the admin GUI with shib +
 Edit ...container_files/httpd/conf/midpoint.conf.auth.shibbolethmidpoint.conf.auth.shibboleth to match the following
