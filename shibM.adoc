@@ -58,7 +58,7 @@ Edit the above file to include the below in the list of <sequence> statements th
         <urlSuffix>gui-default</urlSuffix>
     </channel>
     <module>
-        <name>internalLoginForm</name>
+        <name>httpHeader</name>
         <order>30</order>
         <necessity>sufficient</necessity>
     </module>
