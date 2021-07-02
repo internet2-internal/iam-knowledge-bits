@@ -1,5 +1,7 @@
 # iam-knowledge-bits
 
+link:shibM.adoc[Protecting midPoint with Shibboleth]
+
 link:async-message-resources.adoc[Resources on Async Messaging]
 
 link:iam-features.adoc[IAM Features]
