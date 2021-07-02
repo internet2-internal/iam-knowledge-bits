@@ -5,6 +5,7 @@ All that’s needful
 . Protect the admin GUI with shib
 . mP sec pol: HTTP header module to use REMOTE_USER
 
+### Links to documentation
 
 https://docs.evolveum.com/midpoint/reference/security/authentication/flexible-authentication <= Flexible AuthN
 
