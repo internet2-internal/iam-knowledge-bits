@@ -43,7 +43,7 @@ Edit .../midpoint_server/container_files/mp-home/post-initial-objects/securityPo
 ----
 
 #### Set Shibboleth as the authentication method for the midPoint admin GUI +
-Edit the above file to include the below in the list of <sequence> statements that follow after </modules>
+Edit the above file to include the following snippet in the list of <sequence> statements that follow after </modules>
 
 [source,xml]
 ----
