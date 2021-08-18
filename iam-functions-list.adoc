@@ -17,7 +17,7 @@ self-service identity management +
 password management + 
 profiling +
 progressive profiling +
-preferences + 
+user preferences + 
 account linking +
 consent and privacy protection +
 
@@ -26,9 +26,9 @@ consent and privacy protection +
 
 *Native IAM Capabilities*
 
-multiple AuthN sources and styles, (local SSO, social, federated, protocol gateways) +
+multiple AuthN sources and services, (local SSO, social, federated, protocol gateways) +
 password and MFA management +
-session mgmt, logout +
+
 
 access policy management (coarse and fine grained) +
 access mgmt admin, (distributable) +
@@ -44,7 +44,8 @@ api authNZ, registry, gateway +
 session management and logout +
 provisioning, deprovisioning +
 messaging and api integration with connected apps & services, app integration generally +
-batch reconciliation, near real time sync between registry and connected systems +
+batch reconciliation, 
+near real time sync between registry and connected systems +
 auditing, logging, reporting, attestation, compliance support +
 service provider onboarding and configuration +
 
