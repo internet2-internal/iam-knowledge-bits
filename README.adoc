@@ -1,5 +1,7 @@
 # iam-knowledge-bits
 
+link:mGrouper.adoc[midPoint/Grouper]
+
 link:shibM.adoc[Protecting midPoint with Shibboleth]
 
 link:async-message-resources.adoc[Resources on Async Messaging]
