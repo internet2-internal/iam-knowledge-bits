@@ -1,4 +1,4 @@
-=== mpGrouperPackage.adoc
+=== mp-grouper-package.adoc
 - - -
 _2021-08-23 11:46 State of Discussion on a midPoint/Grouper Package with integrated subject source_
 
