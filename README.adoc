@@ -1,6 +1,6 @@
 # iam-knowledge-bits
 
-link:mGrouper.adoc[midPoint/Grouper]
+link:mp-grouper-package.adoc[midPoint/Grouper Package]
 
 link:shibM.adoc[Protecting midPoint with Shibboleth]
 
