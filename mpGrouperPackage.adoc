@@ -10,7 +10,7 @@ MRG original idea:
 ** Means: Minimize the number of components needed to get a working mP/Grouper environment
 ** Proposal: Have Evolveum populate a Grouper SubjSource Table in their internal DB`
 ** Barrier: Evolveum is not willing to tailor their midPoint package to support this proposal; They want to keep their product free of domain customizations as possible
-**Revised Proposal: T&I offers a configurable installation package for mP/Grouper
+** Revised Proposal: T&I offers a configurable installation package for mP/Grouper
 *** Includes an option to configure for mP to populate a DB Table resource that Grouper is configured to use as a subject source
 *** as a part of the full TAP package that can be installed in a free-standing mode)
 
