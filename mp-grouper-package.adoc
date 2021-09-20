@@ -19,20 +19,20 @@ MRG original idea:
 
 - - -
 
-*Michael Gettes* Jul 22nd at 16:19
+Michael Gettes Jul 22nd at 16:19
 Has anyone done the work to use midPoint as a subject source - accessing with SQL? (edited)
 
-*Steve Hillman*
+Steve Hillman
 I looked at it while prototyping - if I were to do it that way, I’d just have MidPoint write the subjects to a database table using a Connector, then have Grouper query that same table as a subject source
 
-*Mike Mays*
+Mike Mays
 I believe we are planning on doing the same thing as Steve (though haven't build it yet).
 
-*Michael Gettes*
+Michael Gettes
 well, that just seems terribly simple and smart!  @Mike Mays if you pursue i'd be interested in what you learn.  i am on vacation for the next few weeks but i hope to make some progress over the next month or 3 to go down this path.  will try to keep you posted on my experiences as well.  Thank you @Steve Hillman
 
-*James Babb*
+James Babb
 We are also eventually planning to go this route of having midpoint write out subjects to a database table.
 
-*Benjamin Rappleyea*
+Benjamin Rappleyea
 ISU also is currently plan on using this method, starting next week even we should be trialing it.
