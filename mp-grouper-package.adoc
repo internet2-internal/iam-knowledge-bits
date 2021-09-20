@@ -14,7 +14,7 @@ MRG original idea:
 *Revised Proposal*: 
 
 ` T&I should offers a configurable installation package for mP/Grouper as a free-standing subset of the full TAP package +
-` The package should include an option to configure mP to populate a DB Table resource that Grouper is configured to use as its registry subject source
+` The package should include an option to configure mP to populate a DB Table resource that Grouper then uses as its registry subject source
 
 
 - - -
