@@ -13,9 +13,7 @@ MRG original idea:
 
 NOTE: Revised Proposal: T&I offers a configurable installation package for mP/Grouper
 
-` Includes an option to configure for mP to populate a DB Table resource that Grouper is configured to use as a subject source
-
-` as a subset of the full TAP package that can be installed in a free-standing mode)
+* Includes an option to configure for mP to populate a DB Table resource that Grouper is configured to use as a subject source as a subset of the full TAP package that can be installed in a free-standing mode)
 
 
 - - -
