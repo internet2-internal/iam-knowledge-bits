@@ -41,7 +41,8 @@ apps, services as credentialed agents for invoking other services, apis +
 
 api specification, design, documentation, style guidelines +
 api access to all IAM functionality +
-api authNZ, registry, gateway +
+api authNZ +
+api registry, gateway +
 
 session management and logout +
 provisioning, deprovisioning +
