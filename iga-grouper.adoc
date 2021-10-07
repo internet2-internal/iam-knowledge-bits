@@ -1,1 +1,3 @@
 === Identity Governance and Administration (midPoint) and Grouper
+
+link:/file/component&function.adoc[Component and Function Diagram]
