@@ -3,7 +3,7 @@ All the proposed schemes for ‘’enterprise ids” that I’ve heard so far ca
 
 The SAML Subject Identifier Profile: https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/cs01/saml-subject-id-attr-v1.0-cs01.html
 
-*subject-id: {unique id} '@' {scope}*
+=== subject-id: {unique id} '@' {scope}
 
 SYNTAX:
 
@@ -29,6 +29,6 @@ A given value MUST identify the same subject regardless of the context of use or
 
 A single subject MAY be identified simultaneously by a single asserting party by multiple values, but this should be minimized to the extent possible.
 
-*pairwise-id*
+=== pairwise-id
 
 A given subject MUST be identified with a different, though consistent, unique ID for each relying party
