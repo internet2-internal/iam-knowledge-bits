@@ -1,7 +1,7 @@
 All the proposed schemes for ‘’enterprise ids” that I’ve heard so far can also work in SAML federation and OIDC contexts at the cost of a couple additional syntax and semantic constraints. I will write up the details and add a link to these notes when it’s ready"
 
 
-https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/cs01/saml-subject-id-attr-v1.0-cs01.html
+The SAML Subject Identifier Profile: https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/cs01/saml-subject-id-attr-v1.0-cs01.html
 
 *subject-id: {unique id} '@' {scope}*
 
