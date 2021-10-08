@@ -5,7 +5,7 @@ The SAML Subject Identifier Profile: https://docs.oasis-open.org/security/saml-s
 
 === subject-id: {unique id} '@' {scope}
 
-SYNTAX:
+==== SYNTAX:
 
 *MUST BE bound to the XML Schema xsd:string data type [XMLSCHEMA-2]*.
 
@@ -17,7 +17,7 @@ The scope consists of 1 to 127 ASCII characters, each of which is either an alph
 
 The scope deliberately resembles, and often is, a DNS domain name, but is drawn from a more limited character set due to case folding considerations, and no attempt is made to limit the allowable grammar to legal domain names (e.g., it allows consecutive periods).
 
-SEMANTICS:
+==== SEMANTICS:
 
 *A value MUST NOT be assigned to more than a single subject over its lifetime of use under any circumstances*
 
