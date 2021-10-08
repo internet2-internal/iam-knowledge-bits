@@ -1,3 +1,5 @@
+== Future-Proofed and Federation Ready Enterprise Identifiers
+
 All the proposed schemes for ‘’enterprise ids” that I’ve heard so far can also work in SAML federation and OIDC contexts at the cost of a couple additional syntax and semantic constraints. I will write up the details and add a link to these notes when it’s ready"
 
 
