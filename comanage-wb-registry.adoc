@@ -20,8 +20,10 @@ API and SQL provisioner; has its own data model, cleans out the metadata and cre
 ID Match 1.0 to be released in a week or two. Want Registry 4 with Match to make match configurable. Dump COm DB after the initial config, then re-import clean; BennO: It’s probably best for now
 
 - - -
+
 git clone -b COmanageAsRegistry git@github.internet2.edu:internet2/InCommonTAP-Examples.git
 
+- - -
 
 - Ethan: Lots of sleep and wait calls in our docker-compose.yml
 - TommyD: What does mP need for person identities? PaulC: in mP, ‘name’ needs to be a persistent person identifier;
