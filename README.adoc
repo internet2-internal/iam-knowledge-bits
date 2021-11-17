@@ -1,5 +1,7 @@
 # iam-knowledge-bits
 
+link:comanage-wb-registry.adoc[COmanage as Registry in Workbench]
+
 link:mp-grouper-package.adoc[midPoint/Grouper Package]
 
 link:shibM.adoc[Protecting midPoint with Shibboleth]
