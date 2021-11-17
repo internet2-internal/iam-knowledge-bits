@@ -2,6 +2,9 @@ _2021-11-17 14:00 COmanage as Workbench Registry_
 
 Tommy Doan, Ethan Kromhout, Keith Hazelton zoom:
 
+midPoint provisioning back to COm: COm sets emailAlias, passes to mP; but should mP write the email back to COm; similar to phone number;
+
+
 - - -
 
 22 Oct SIWG:
