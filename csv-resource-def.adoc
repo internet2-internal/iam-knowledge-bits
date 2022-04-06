@@ -61,9 +61,12 @@ _2022-04-06 13:59 csv connector how-to: Resource Definition File_
     <schemaHandling>
 
         <objectType>
+            <kind>account</kind>
+            <intent>default</intent>
             <displayName>Default Account</displayName>
             <default>true</default>
             <objectClass>ri:AccountObjectClass</objectClass>
+
 
             <attribute>
                 <ref>ri:username</ref>
