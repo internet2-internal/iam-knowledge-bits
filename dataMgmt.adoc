@@ -1,0 +1,12 @@
+
+==== Data Flow discussion:
+
+* LoB systems have a set of attributes for which they are authoritative
+
+* *Authoritative attributes from various LoB systems* play a role in supporting other org processes
+
+* The best conceptual model for org processes will cover *domain entities and their attributes*
+
+* Consequence: in many cases computation will be required to transform *raw LoB data* into the elements of the *Org. data model*
+
+
