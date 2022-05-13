@@ -11,7 +11,7 @@ working example:
 
 TBD: SoR person to mP user schema mapping utility
 
-Next resource definition: develop, test, document  SIS resource creation 100-student sample from BennO's mock data sets
+Next resource definition: develop, test, document  SIS resource creation using the 100-student csv sample from BennO's mock data sets
 /Users/khazelton/opt/non.adoc/sis.csv
 
 - - -
