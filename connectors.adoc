@@ -30,17 +30,16 @@ System configuration xml; after logging element:
     <type>UserType</type>
     <objectTemplateRef xmlns:tns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" oid="8098b124-c20c-4965-8adf-e528abedf7a4" relation="org:default" type="tns:ObjectTemplateType"/>
 </defaultObjectPolicyConfiguration>
-```
-.
-That template ref, oid="8098b124-c20c-4965-8adf-e528abedf7a4", points to ../objects/objectTemplates/UserTemplate.xml which assigns the unique name and uid
 
-```
 uid,firstname,lastname,department,mail,validFrom,validTo
 E600001,John R,Smith,HR_SOR,xjsmith@example.com,2018-01-01,9999-12-31
 E600002,Alice,Anderson,HR_SOR,xaanderson@example.com,2016-03-15,9999-12-31
 E600003,Ellen,Johnson,HR_SOR,xejohnson@example.com,2019-10-01,2019-12-31
 E600004,Ron,Vasquez,HR_SOR,xrvasquez@example.com,2019-01-01,2019-10-31
 ```
+
+That template ref, oid="8098b124-c20c-4965-8adf-e528abedf7a4", points to ../objects/objectTemplates/UserTemplate.xml which assigns the unique name and uid
+
 csv resource def template: ../non.adoc/extCsvResourceA.xml
 
 Resource on Aktis: 'HR SOR Source'
