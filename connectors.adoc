@@ -14,10 +14,12 @@ TBD: SoR person to mP user schema mapping utility
 Next resource definition: develop, test, document  SIS resource creation 100-student sample from BennO's mock data sets
 /Users/khazelton/opt/non.adoc/sis.csv
 
+- - -
+
 https://github.com/Evolveum/midpoint-samples/blob/master/samples/evolveum/object-template-user.xml
  <= user template +
 
- A user template may be applied globally by including the following snippet in xref:/midpoint/reference/concepts/system-configuration-object/just after the "logging" element:
+A user template may be applied globally by including the following snippet in xref:/midpoint/reference/concepts/system-configuration-object/just after the "logging" element:
 
  <defaultUserTemplateRef oid="10000000-0000-0000-0000-000000000222"/>
 
@@ -503,3 +505,4 @@ See connid-dev mailing list archives.
 _2020-02-03 19:32 references and links_
 
 https://evolveum.com/blog/  <=
+
