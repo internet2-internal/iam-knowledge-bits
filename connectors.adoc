@@ -25,7 +25,7 @@ A user template may be applied globally by including the following snippet in xr
 
 System configuration xml; after logging element:
  
- ```
+```
  <defaultObjectPolicyConfiguration id="101">
     <type>UserType</type>
     <objectTemplateRef xmlns:tns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" oid="8098b124-c20c-4965-8adf-e528abedf7a4" relation="org:default" type="tns:ObjectTemplateType"/>
