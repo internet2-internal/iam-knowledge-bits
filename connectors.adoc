@@ -30,7 +30,6 @@ System configuration xml; after logging element:
     <type>UserType</type>
     <objectTemplateRef xmlns:tns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" oid="8098b124-c20c-4965-8adf-e528abedf7a4" relation="org:default" type="tns:ObjectTemplateType"/>
 </defaultObjectPolicyConfiguration>
-
 uid,firstname,lastname,department,mail,validFrom,validTo
 E600001,John R,Smith,HR_SOR,xjsmith@example.com,2018-01-01,9999-12-31
 E600002,Alice,Anderson,HR_SOR,xaanderson@example.com,2016-03-15,9999-12-31
