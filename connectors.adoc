@@ -23,7 +23,7 @@ A user template may be applied globally by including the following snippet in xr
 
  <defaultUserTemplateRef oid="10000000-0000-0000-0000-000000000222"/>
 
- System configuration xml; after logging element:
+System configuration xml; after logging element:
  
  ```
  <defaultObjectPolicyConfiguration id="101">
