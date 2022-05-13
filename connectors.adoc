@@ -505,5 +505,6 @@ See connid-dev mailing list archives.
 
 _2020-02-03 19:32 references and links_
 
-https://evolveum.com/blog/  <=
+https://evolveum.com/blog/
+ <= +
 
