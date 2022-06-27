@@ -13,7 +13,7 @@ _2022-06-27 09:15 Bill & Keith: Intro to our workgroups in the T&I space for And
 ** Charter:  https://docs.google.com/document/d/1Zp2OUWd0EYWndCFtoEqCoxPWT2jRRFxJh-94V1zfnrk/edit
 ** Notes: https://docs.google.com/document/d/1ERsYSxaPlPZRI5jq1l7puCCJnCt2sVuvI0xb_SBDlAc/edit
 
-* TAP Suite as Shib/SAML protected SPs
+* TAP Suite: https://incommon.org/trusted-access/
 
 * Collaboration Success Program: https://spaces.at.internet2.edu/display/TIERCSP/InCommon+Collaboration+Success+Program
 
