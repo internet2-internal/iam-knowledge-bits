@@ -1,0 +1,19 @@
+==== Bill Kaufman, Keith Hazelton, Andrew Scott: Trust and Identity References and Links
+
+- - -
+_2022-06-27 09:15 Bill & Keith: Intro to our workgroups in the T&I space for Andrew Scott_
+
+* SIWG: http://bit.ly/siwg-01 Wed June 28, 3 pm Eastern, then the following Fri July 8, 10 am; Repeat cycle
+
+* PS Integration WG:
+** Charter: https://spaces.at.internet2.edu/display/DSAWG/InCommon+PeopleSoft+Integration+Working+Group
+** Notes: https://docs.google.com/document/d/12UGDAuQ7YlX7szWd4heHyMUaTjPe3HyeWmrF174nQvc/edit
+
+* midPoint Users Group:
+** Charter:  https://docs.google.com/document/d/1Zp2OUWd0EYWndCFtoEqCoxPWT2jRRFxJh-94V1zfnrk/edit
+** Notes: https://docs.google.com/document/d/1ERsYSxaPlPZRI5jq1l7puCCJnCt2sVuvI0xb_SBDlAc/edit
+
+* TAP Suite as Shib/SAML protected SPs
+
+* Collaboration Success Program: https://spaces.at.internet2.edu/display/TIERCSP/InCommon+Collaboration+Success+Program
+
