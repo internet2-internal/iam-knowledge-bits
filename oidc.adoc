@@ -1,12 +1,4 @@
 === oidc.adoc   OpenID Connect
-https://global.gotomeeting.com/join/456253885 +
-https://github.com/daserzw/oidc-edu-wg/blob/master/meeting_notes.md +
-https://github.com/daserzw/oidc-edu-wg/
-  blob/master/charter.md +
-https://wiki.geant.org/display/AARC/AARC+Architecture +
-https://openid.net/developers/specs/ <= OpenID Specifications +
-https://openid.net/specs/openid-connect-federation-1_0.html <= OpenID Connect Federation 1.0, Draft 12, June 30, 2020
-SEE also Gluu server 4.2 OIDC and UMA support
 
 - - -
 _2022-07-11 11:31 OIDC Fed References and links_
@@ -38,3 +30,15 @@ https://www.cilogon.org/oidc
  <= cilogon oidc op +
 https://docs.openathens.net/display/public/OAAccess/Apache+OpenID+Connect+example
  <= +
+
+- - -
+_2022-07-11 11:53 references and links_
+
+https://global.gotomeeting.com/join/456253885 +
+https://github.com/daserzw/oidc-edu-wg/blob/master/meeting_notes.md +
+https://github.com/daserzw/oidc-edu-wg/
+  blob/master/charter.md +
+https://wiki.geant.org/display/AARC/AARC+Architecture +
+https://openid.net/developers/specs/ <= OpenID Specifications +
+https://openid.net/specs/openid-connect-federation-1_0.html <= OpenID Connect Federation 1.0, Draft 12, June 30, 2020
+SEE also Gluu server 4.2 OIDC and UMA support
