@@ -4,7 +4,7 @@ _2022-09-26 12:45 material for Tuesday's mPUG presentation on midScribe_
 
 https://github.com/Evolveum/midscribe
 
-Generate the documentation from midPoint configuration objects with this tool easily and conveniently in asciidoc or HTML
+Generate documentation from midPoint configuration objects with this tool easily and conveniently in asciidoc or HTML
 
 Prototype of midScribe available now, production version in midPoint 4.5
 
