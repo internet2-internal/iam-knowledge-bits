@@ -9,7 +9,7 @@ Generate documentation from midPoint configuration objects with this tool easily
 Prototype of midScribe available now, production version in midPoint 4.5
 
 ```
-bash-3.2$ git clone git@github.com:Evolveum/midscribe.git
+bash-3.2$ *git clone git@github.com:Evolveum/midscribe.git*
 Cloning into 'midscribe'...
 Enter passphrase for key '/Users/khazelton/.ssh/kh_rsa':
 remote: Enumerating objects: 1232, done.
