@@ -174,7 +174,7 @@ bash-3.2$ java -jar midscribe-cmd/target/midscribe-executable.jar generate -s ~/
 12:43:43.076 [main] DEBUG com.evolveum.midpoint.util.ClassPathUtil - Found 35 classes in package com.evolveum.prism.xml.ns._public.types_3
 12:43:43.183 [main] DEBUG com.evolveum.midpoint.util.ClassPathUtil - Found 14 classes in package com.evolveum.prism.xml.ns._public.query_3
 12:43:43.492 [main] DEBUG com.evolveum.midpoint.util.ClassPathUtil - Found 1010 classes in package com.evolveum.midpoint.xml.ns._public.common.common_3
-,,,
+...
 12:43:44.539 [main] DEBUG org.apache.velocity.loader - ResourceManager: found /template/users.vm with loader org.apache.velocity.runtime.resource.ResourceCacheImpl
 12:43:44.540 [main] DEBUG org.apache.velocity.loader - ResourceManager: found /template/conclusion.vm with loader org.apache.velocity.runtime.resource.ResourceCacheImpl
 
