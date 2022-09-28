@@ -1,7 +1,7 @@
 === Material for Friday's Software Integration Working Group exploration of midScribe
 :source-highlighter: highlight.js
 
-==== Download and install midScribe*
+==== Download midScribe
 
  https://github.com/Evolveum/midscribe
 
@@ -39,8 +39,12 @@ drwxr-xr-x   12 khazelton  staff     384 Sep 26 12:40 .git
 drwxr-xr-x    4 khazelton  staff     128 Sep 26 12:40 midscribe-cmd
 drwxr-xr-x    4 khazelton  staff     128 Sep 26 12:40 midscribe-core
 -rw-r--r--    1 khazelton  staff    8456 Sep 26 12:40 pom.xml
+----
 
-bash-3.2$ mvn clean install -DskipTests
+==== Install midScribe
+ bash-3.2$ mvn clean install -DskipTests
+
+[source,bash]
 [INFO] Scanning for projects...
 [INFO] ------------------------------------------------------------------------
 [INFO] Reactor Build Order:
