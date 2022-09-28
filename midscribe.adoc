@@ -113,6 +113,7 @@ Downloaded from evolveum: https://nexus.evolveum.com/nexus/content/groups/public
 [INFO] Finished at: 2022-09-26T12:41:45-05:00
 [INFO] - - - - - - - - - - - - - - - - 
 
+[source,bash]
 bash-3.2$ ls -la
 total 408
 drwxr-xr-x   12 khazelton  staff     384 Sep 26 12:40 .
