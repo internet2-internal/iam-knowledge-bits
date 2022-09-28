@@ -1,9 +1,7 @@
 === Material for Friday's Software Integration Working Group exploration of midScribe
 :source-highlighter: highlight.js
 
-==== Download midScribe
-
- https://github.com/Evolveum/midscribe
+==== Download midScribe https://github.com/Evolveum/midscribe
 
 Generate documentation from midPoint configuration objects with this tool easily and conveniently in asciidoc or HTML
 
