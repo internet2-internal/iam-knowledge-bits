@@ -9,7 +9,8 @@ Generate documentation from midPoint configuration objects with this tool easily
 
 Prototype of midScribe available now, production version in midPoint 4.5
 
- <strong>git clone git@github.com:Evolveum/midscribe.git</strong>
+ git clone git@github.com:Evolveum/midscribe.git
+ 
 [source,bash]
 ----
 Cloning into 'midscribe'...
