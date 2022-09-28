@@ -179,7 +179,10 @@ bash-3.2$ pwd
 
  bash-3.2$ java -jar midscribe-cmd/target/midscribe-executable.jar generate \
   -s ~/opt/non.adoc/configXml -ao documentation.adoc
-
+  
+ java -jar midscribe-executable.jar generate -s <FOLDER_WITH_MIDPOINT_XML_OBJECTS> -ao documentation.adoc
+           ------------------------              --------------------------------      ------------------
+           
 [source,bash]
 ----
 12:43:41.388 [main] DEBUG com.evolveum.midscribe.generator.Generator - Setting up midPoint store from class: class com.evolveum.midscribe.generator.InMemoryObjectStore
