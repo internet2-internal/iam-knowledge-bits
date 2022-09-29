@@ -217,5 +217,6 @@ drwxr-xr-x    5 khazelton  staff     160 Sep 26 12:41 midscribe-core
 
 ==== View generated document
 
-atom documentation.adoc
+ 
+bash-3.2$ atom documentation.adoc
 
