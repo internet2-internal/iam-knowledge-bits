@@ -177,7 +177,7 @@ bash-3.2$ pwd
 
 ==== Run midScribe
 
- bash-3.2$ java -jar midscribe-cmd/target/midscribe-executable.jar generate \
+ java -jar midscribe-cmd/target/midscribe-executable.jar generate \
   -s ~/opt/non.adoc/configXml -ao documentation.adoc
   
  java -jar midscribe-executable.jar generate -s <FOLDER_WITH_MIDPOINT_XML_OBJECTS> -ao documentation.adoc
@@ -217,6 +217,5 @@ drwxr-xr-x    5 khazelton  staff     160 Sep 26 12:41 midscribe-core
 
 ==== View generated document
 
- 
-bash-3.2$ atom documentation.adoc
+ atom documentation.adoc
 
