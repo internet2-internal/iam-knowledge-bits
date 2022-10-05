@@ -1,6 +1,6 @@
 # iam-knowledge-bits
 
-link:tap-with-azure-ad.adoc 
+link:tap-with-azure-ad.adoc[missing] 
 
 link:comanage-wb-registry.adoc[COmanage as Registry in Workbench]
 
