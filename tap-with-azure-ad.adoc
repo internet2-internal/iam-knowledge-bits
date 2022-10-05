@@ -1,5 +1,0 @@
-=== tap-with-azure-ad.adoc
-- - -
-_2022-10-05 10:54_
-
-https://azure.microsoft.com/en-us/products/active-directory/#overview +
