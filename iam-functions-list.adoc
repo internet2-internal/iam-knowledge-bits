@@ -13,7 +13,7 @@ credential binding +
 account validation +
 attribute verification +
 identity resolution +
-support for multiple identity records (and credentials) for a single person +
+support for multiple accounts (and credentials in some cases) for a single identified person +
 
 self-service identity management + 
 password management + 
