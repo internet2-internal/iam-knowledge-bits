@@ -35,6 +35,7 @@ password and MFA management +
 access policy management (coarse and fine grained) +
 access mgmt admin, (distributable) +
 request/approval processes +
+access to services +
 lifecycle transitions definition, admin, and automation +
 service accounts +
 apps, services as credentialed agents for invoking other services, apis +
