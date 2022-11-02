@@ -31,9 +31,8 @@ consent and privacy protection +
 multiple AuthN sources and services, (local SSO, social, federated, protocol gateways) +
 password and MFA management +
 
-
 access policy management (coarse and fine grained) +
-access mgmt admin, (distributable) +
+access mgmt admin (distributable) +
 request/approval processes +
 access to services +
 lifecycle transitions definition, admin, and automation +
