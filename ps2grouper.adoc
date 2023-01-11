@@ -9,7 +9,7 @@ We've got kind of three main paths the data goes through to get from from People
 
 image::images/GrouperPsIntegUNC.png[three paths]
 
-The The first one kind of the the largest and most complex is our our homegrown Java app. We call it directory manager, but it's basically been
+The first one kind of the the largest and most complex is our our homegrown Java app. We call it directory manager, but it's basically been
 the place where the business logic happens for deciding people's, affiliation states and things like that, and getting those things published out to, particularly, the Open LDAP Directory, but also Active Directory.
 
 So that path through Directory Manager includes our oldest integration, which is with campus solutions. We brought up campus solutions in 2009 well ahead of bringing up the HR And finance modules. The integrations are messaging and the reason for those two different transports are that the original campus solutions integration was all messaging.
