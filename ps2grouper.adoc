@@ -59,17 +59,12 @@ and I should have said this before. But but Please interrupt with questions as w
 So it's a really, really quick one about the diagram that you're showing that Are the arrows correct? Are you taking data from and from Fromatica and sending it to people talk? Or is it the other way?
 I I I usually debated which way to point these arrows, but this is our sql query, so informatic that is, reaching out to the Peoplesoft hours, The Nsql query and pulling data back. I see.
 
-The third flow is just direct loader jobs that people saw from that group or a queries people. Software so probably the the courses and course roleare the
- main use of these queries.
+The third flow is just direct loader jobs that people saw from that group or a queries people. Probably the the courses and course roles are the main use of these queries.
 We we do publish all of our courses out to group, or you know, each semester, and then break out
-the different roles inside the courses. So, student student, you know, faculty primary
-teaching assistant., all of those kinds of it's it's
-that didn't get published out to. For example,
- components that we have,
-and those those really are the the three paths happy to go into more detail on any one of them, as people have questions.
-, are there? So what are your Lms or any management systems,
-mainly, or you have several, I guess. Yeah. Why, why would you have one? Right? So our our current Currently, the majority of our courses are in sakai
- but we are trying to migrate to canvas. So we have something a little bit larger than pilot groups on campus at this point.
+the different roles inside the courses. So, student, faculty, primary
+teaching assistant, all of those kinds of roles.
+
+Currently, the majority of our courses are in sakai but we are trying to migrate to canvas. So we have something a little bit larger than pilot groups on campus at this point.
 
 - - -
 
