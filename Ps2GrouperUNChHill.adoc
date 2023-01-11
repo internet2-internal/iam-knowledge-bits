@@ -6,7 +6,7 @@ There's maybe a a story that I didn't include about how groper data gets indirec
 
 We've got kind of three  main paths the data goes through to get from from Peoplesoft to to Grouper.  
 
-image::"images/Grouper Data Integration with PeopleSoft @ UNC Chapel Hill.png"[three paths]
+image::images/GrouperPsIntegUNC.png[three paths]
 
 The The first one kind of the the largest and most complex is our our homegrown Java app. We call it directory manager, but it's basically been
 the place where the business logic happens for deciding people's, affiliation states and things like that, and getting those things published out to, particularly, the Open LDAP Directory, but also Active Directory.
