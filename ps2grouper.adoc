@@ -14,6 +14,8 @@ image::images/unc3flows.png[three paths]
 The first path is the the largest and most complex is our our homegrown Java app. We call it directory manager, but it's basically been
 the place where the business logic happens for deciding people's, affiliation states and things like that, and getting those things published out to, particularly, the Open LDAP Directory, but also Active Directory.
 
+image::images/uncInfMat.jpg[Informatica path]
+
 So that path through Directory Manager includes our oldest integration, which is with campus solutions. We brought up campus solutions in 2009 well ahead of bringing up the HR And finance modules. The integrations are messaging and the reason for those two different transports are that the original campus solutions integration was all messaging.
 
 The original campus solutions integration was all messaging based, and then we just found that later a polling strategy was perhaps at least as effective as the messaging we were doing.
