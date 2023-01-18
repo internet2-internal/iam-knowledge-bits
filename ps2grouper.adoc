@@ -41,7 +41,7 @@ first of all, it's subject source,
 but also affiliations with student type and departments all come through that instance. So these are fairly indirect as is obvious. But as I mentioned, they perform well, this just works. It's just kind of
 old and very C specific.
 
-The second flow that we have I mentioned Informatica,
+The second flow we have mentioned is through Informatica,
 and it's doing SQL queries into any of the big towers along with some other data sources. Honestly, it's just here we're concerned about Peoplesoft. Informatica has the capability to
 push those in the group or via the group or web services. So a lot of the roles that our PeopleSoft security folks create are useful in other applications besides just inside PeopleSoft, so they they function. As for
 proxies to other data that people might have access to because of the roles that they have. And and one of the Peoplesoft powers. So, for example, they can go to a data warehouse.
