@@ -13,7 +13,7 @@ credential binding +
 account validation +
 attribute verification +
 identity resolution +
-support for multiple identity records (and credentials) for a single person +
+support for multiple accounts (and credentials in some cases) for a single identified person +
 
 self-service identity management + 
 password management + 
@@ -31,10 +31,10 @@ consent and privacy protection +
 multiple AuthN sources and services, (local SSO, social, federated, protocol gateways) +
 password and MFA management +
 
-
 access policy management (coarse and fine grained) +
-access mgmt admin, (distributable) +
+access mgmt admin (distributable) +
 request/approval processes +
+access to services +
 lifecycle transitions definition, admin, and automation +
 service accounts +
 apps, services as credentialed agents for invoking other services, apis +
