@@ -22,9 +22,9 @@ The original campus solutions integration was all messaging based, and then we j
 So when we did the integrations with HR And Finance, those were done as as SOAP transport integrations and either way it's It's pretty close to real time. So the the information that's pushed by messaging. And unless there is a ton of changes that back things the updates are near real-time.
 
 Those that are polling or polling every five minutes are an acceptable form of data integration. But a second path that we use is Informatica, an ETL tool. So the main thing that's used for is for developers in the group that runs people soft to write queries,
-and then either push those out the different locations, or create apis in informatica for people to retrieve data without having direct database access.
+and then either push those out the different locations, or create apis in informatica for people to retrieve data without having direct database access. 
 
-image::images/unc3flows.png[three paths]
+image::images/uncInfMat.jpg[Informatica path]
 
 So the developers in relation to group or do a fair amount of querying of things in those databases, and then pushing information into grouper for a couple of use cases i'll talk a little bit more about.
 
