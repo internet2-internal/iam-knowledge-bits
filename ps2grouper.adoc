@@ -5,6 +5,8 @@ Ethan Kromhout, 2 Nov 2022
 I wanted to talk about how our data currently gets from Peoplesoft to Grouper.
 There's maybe a story that I didn't include about how grouper data gets indirectly to peoplesoft. But maybe I can comment about that at the end.
 
+image::images/uncInfMat.jpg[Informatica path]
+
 We've got three main paths the data goes through to get from from Peoplesoft to to Grouper. 
 
 image::images/unc3flows.png[three paths]
