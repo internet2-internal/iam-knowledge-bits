@@ -1,0 +1,37 @@
+=== SIWG-2022.adoc 
+- - -
+_2023-01-08 20:44:32 submit list of work items and accomplishments_
+
+https://spaces.at.internet2.edu/display/ISI/Service+Management+PoR-2022 
+
+planing and launch of midPoint User Group and Peoplesoft integration Wg
+
+*-Jan 2022, p. 221-* + 
+ID Match API complete implementwtions of the API in COmanage and independently in midPoint +
+Recorded discussion of the possible uses of Grouper loader jobs w BillT and CarlW +
+
+*-Feb 2022, pp. 112-113-* +
+Recorded discussion of Grouper templating, provisioning and proposed entity data system capabilities with Chris Hyzer +
+Recorded discussion of COmanage and midPoint user invitation, self-registration, and onboarding and mP SSH connector 
+
+*-Apr 2022, pp. 76-78-* +
+Arch and design for using COmanage as Identity Registry integrated with midPoint for provisioning
+
+*-May 2022. p. 71-* +
+Volunteers take on drafting a list of connector how-tos +
+Help organizing a panel on campus midPoint deployments for Tech Ex +
+
+*-June, July 2022, pp. 51-2-* +
+Interview James Babb to obtain better understanding of the growing adoption of Azure AD for a growing set of IAM tasks +
+Organizing project for next iteration of Grouper/midPoint integration +
+Procesa map illustrating the path from raw SoR data to access policy and enforcement +
+Reviewing state of development of ProvisioningIAM's open source Base Connector Utility for creating ConnID connectors +
+
+*-September, 2022-* p.24 +
+end-to-end demo of the auto-documentation feature of midPoint, ultimately this functionality was incorporated into the TAP Workbench used by participants in the Collaboration Success Program. p. 24 +
+
+*-October-December 2022, pp. 1-19-* +
+Conducted review of the draft BTAA Provisioning Cookbook + 
+Recorded presentation on the WebAuthN passwordless login service at Duke U. +
+Exploring tools and methods for performance analysis on interacting TAP components +
+
