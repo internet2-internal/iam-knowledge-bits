@@ -1,6 +1,5 @@
-=== perydAffilFwork.adoc
+=== Peoplesoft Affiliation Framework at SMU, Pery Doan, 2 December 2022
 
-=== start presentation
 
 I'm glad to know that we have some people soft developers on the call. I wasn't sure how this meeting was going to go, so I kind of prepared for doing a little bit more of a deep dive on how the affiliation process actually works, even though at SMU We've um gone with um, using some of the delivered functionality, but then also have some custom implementation that goes with it. 
 
