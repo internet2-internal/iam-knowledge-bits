@@ -8,7 +8,7 @@ So I will start with just showing you guys, some diagrams of our environment. Do
 
 So just for you Peoplesoft folks. This is kind of our environment here. At some you we have CS HCM And Financials,
 
-image::images/mySMU.png['PeopleSoft Packages', width=700]
+image::images/mySmu.png['PeopleSoft Packages', width=700]
 
 and we try to keep current with um updates and fixes on a quarterly basis, and we are an oracle shop on release one thousand 19.16 and we use canvas solutions as our portal, and we leverage unified navigation to pull our Hcmfs content into our CS home pages, and we do heavily use uh Gideon Taylor: Well, I say heavily, we we now have it across all of three environments, and we um are starting to become more and more dependent on that uh framework.
 
