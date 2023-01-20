@@ -48,11 +48,7 @@ but as you can see here, Um, we have e instructor assigned to six hundred and si
 
 244
 00:32:12.110 --> 00:32:29.800
-Pery Doan: and then they retire, and then so they're in this table. This full time faculty. They retire. They come back as adjuncts, and nobody updates this to to adjunct right. So we're We're moving in in other projects to try to improve that data quality, and we have made a lot of progress in,
-
-245
-00:32:29.810 --> 00:32:38.829
-Pery Doan: you know, trying to sync it up with what Job data says and things like that. But we're still not at one hundred percent confidence in
+Pery Doan: and then they retire, and then so they're in this table. This full time faculty. They retire. They come back as adjuncts, and nobody updates this to adjunct again. So we're moving in other projects to try to improve that data quality, and we have made a lot of progress in trying to sync it up with what job data says and things like that. But we're still not at one hundred percent confidence
 
 246
 00:32:38.840 --> 00:32:52.109
