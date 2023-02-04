@@ -6,11 +6,8 @@ summaries of presentations in I2/InC  into an easily searchable unified resource
 
 working with BTAA on their Provisioning Survey (summer-ish)
 
-participating in T&I use-case architecture subgroup
 
-testing and promoting Match API implementations in COmanage and midPoint
 
-documenting midPoint connector configuration for common provisioning targets
 
 
 
