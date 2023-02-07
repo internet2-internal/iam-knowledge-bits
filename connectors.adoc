@@ -60,6 +60,7 @@ schema extension xsd's go in $MIDPOINT_HOME/schema
 
 ~/opt/InCommonTAP-Examples-current/Workbench/midpoint_server/container_files/mp-home$
 
+```
 tree . -L 2
 .
 ├── config.xml
