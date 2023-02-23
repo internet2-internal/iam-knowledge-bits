@@ -2,7 +2,7 @@
 
 === Walkthrough midPont UI Screenshots during DB table Resource Defintion
 
-
+.First page of resource definition
 image:/images/Screenshot 2023-02-23 at 14.03.59.png[
 "First page of resource definition",width=128,
 link="/images/Screenshot 2023-02-23 at 14.03.59.png"]
