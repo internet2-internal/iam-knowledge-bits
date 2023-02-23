@@ -4,5 +4,5 @@
 
 
 image:/images/Screenshot 2023-02-23 at 14.03.59.png[
-"First page of resource definition",width=64,
+"First page of resource definition",width=96,
 link="/images/Screenshot 2023-02-23 at 14.03.59.png"]
