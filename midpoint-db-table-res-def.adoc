@@ -2,4 +2,7 @@
 
 === Walkthrough midPont UI Screenshots during DB table Resource Defintion
 
-link:images/importGuests.png[task]
+
+image:/images/Screenshot 2023-02-23 at 14.03.59.png[
+"First page of resource definition",width=64,
+link="/images/Screenshot 2023-02-23 at 14.03.59.png"]
