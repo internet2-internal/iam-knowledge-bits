@@ -9,7 +9,7 @@ image:/images/Screenshot 2023-02-23 at 14.03.59.png[
 "First page of resource definition",width=128,
 link="/images/Screenshot 2023-02-23 at 14.03.59.png"]
 
-.Basiic tab
+.Basic tab
 
 image:/images/Screenshot 2023-02-23 at 14.05.13.png[
 "First page of resource definition",width=128,
@@ -23,9 +23,9 @@ link="/images/Screenshot 2023-02-23 at 14.05.48.png"].
 
 .Connector configuration (bottom half of page)
 
-image:/images/Screenshot 2023-02-23 at 14.06.48.png[
+image:/images/Screenshot 2023-02-23 at 14.06.48.png
 "First page of resource definition",width=128,
-link="/images/Screenshot 2023-02-23 at 14.06.48png"]
+link="Screenshot 2023-02-23 at 14.06.48.png"]
 
 .Connector 
 
