@@ -25,7 +25,7 @@ link="/images/Screenshot 2023-02-23 at 14.05.48.png"]
 
 image:/images/Screenshot 2023-02-23 at 14.06.48.png
 "First page of resource definition",width=128,
-link="Screenshot 2023-02-23 at 14.06.48.png"]
+link="/images/Screenshot 2023-02-23 at 14.06.48.png"]
 
 .Connector 
 
