@@ -14,3 +14,75 @@ link="/images/Screenshot 2023-02-23 at 14.03.59.png"]
 image:/images/Screenshot 2023-02-23 at 14.05.13.png[
 "First page of resource definition",width=128,
 link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+.Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"].
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
