@@ -1,0 +1,5 @@
+= midPoint Database Table Resource Definition How-to
+
+=== Walkthrough midPont UI Screenshots during DB table Resource Defintion
+
+link:images/importGuests.png[task]
