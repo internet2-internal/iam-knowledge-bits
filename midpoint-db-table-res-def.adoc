@@ -27,11 +27,11 @@ image:/images/Screenshot 2023-02-23 at 14.06.48.png[
 "First page of resource definition",width=128,
 link="/images/Screenshot 2023-02-23 at 14.06.48.png"]
 
-.Connector 
+.Accounts tab 
 
-image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+image:/images/Screenshot 2023-02-23 at 14.07.12.png[
 "First page of resource definition",width=128,
-link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+link="/images/Screenshot 2023-02-23 at 14.07.12.png"]
 
 Basiic tab
 
