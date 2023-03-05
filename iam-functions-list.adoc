@@ -68,7 +68,7 @@ identity and entitlement data access +
 
 on-prem, cloud, hybrid, hosted +
 
-Lecture Notes in Computer Science
+
 - - -
 
 *The ...ities*
