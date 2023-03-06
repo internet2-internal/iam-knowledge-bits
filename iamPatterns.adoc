@@ -8,17 +8,6 @@
 *- Use Case 4 - Guest Systems -* +
 *- Use Case 5 - Identity Lifecycle Management -* +
 
-
-#### Level X: Use Cases with base architecture
-
-#### Level X: Use Cases with base architecture
-
-#### Level X: Use Cases with base architecture
-
-#### Level X: Generic IAM Functions
-
-#### Level X: Ground-level IAM Funtions
-
 ### Diagrams
 
 image:/images/archPatternBackbone.png[
