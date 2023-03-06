@@ -19,6 +19,8 @@
 
 #### Level X: Ground-level IAM Funtions
 
+### Diagrams
+
 image:/images/archPatternBackbone.png[
-"IAM Arch Backbone",width=128,
+"IAM Arch Backbone",
 link="/images/archPatternBackbone.png"]
