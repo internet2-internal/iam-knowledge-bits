@@ -1,9 +1,20 @@
 ### IAM Patterns Ideas
 
-#### Use Cases with base architecture
+#### Level X: Use Cases with base architecture
 
 *- Use Case 1 - Federation Enablement -* +
 *- Use Case 2 - Managing Access -* +
 *- Use Case 3 - Scholarly Collaborations -* +
 *- Use Case 4 - Guest Systems -* +
 *- Use Case 5 - Identity Lifecycle Management -* +
+
+
+#### Level X: Use Cases with base architecture
+
+#### Level X: Use Cases with base architecture
+
+#### Level X: Use Cases with base architecture
+
+#### Level X: Generic IAM Functions
+
+#### Level X: Ground-level IAM Funtions
