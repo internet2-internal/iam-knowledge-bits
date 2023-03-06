@@ -2,7 +2,7 @@
 
 #### Use Cases with base architecture
 
-*- Use Case 1 - Federation Enablement -*
+*- Use Case 1 - Federation Enablement -* +
 *- Use Case 2 - Managing Access -*
 
 *- Use Case 3 - Scholarly Collaborations -*
