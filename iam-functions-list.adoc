@@ -61,12 +61,12 @@ directory services +
 IAM data dictionary +
 identity and entitlement data access +
 
+
 - - -
 
 *Deployment Models*
 
 on-prem, cloud, hybrid, hosted +
-
 
 
 - - -

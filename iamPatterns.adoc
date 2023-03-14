@@ -1,0 +1,15 @@
+### IAM Patterns Ideas
+
+#### Level X: Use Cases with base architecture
+
+*- Use Case 1 - Federation Enablement -* +
+*- Use Case 2 - Managing Access -* +
+*- Use Case 3 - Scholarly Collaborations -* +
+*- Use Case 4 - Guest Systems -* +
+*- Use Case 5 - Identity Lifecycle Management -* +
+
+### Diagrams
+
+image:/images/archPatternBackbone.png[
+"IAM Arch Backbone",
+link="/images/archPatternBackbone.png"]
