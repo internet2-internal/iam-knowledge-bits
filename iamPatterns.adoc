@@ -1,5 +1,10 @@
 ### IAM Patterns Ideas
 
+https://docs.google.com/spreadsheets/d/1c7k2871uY6fm_Wz7M-bW-e1ZP511-uYWJf0tCbABGOQ/edit#gid=44522133
+ <- iamCapFunc +
+ https://drive.google.com/file/d/14N45a0Wu0BeapmChRxj27uILA1OJqf_L/view?usp=sharing
+ <- T&I Reference Architecture +
+
 #### Level X: Use Cases with base architecture
 
 *- Use Case 1 - Federation Enablement -* +
