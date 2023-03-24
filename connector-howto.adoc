@@ -1,4 +1,4 @@
-=== connectors.adoc
+=== connector-howto.adoc
 
 SEE workbench.adoc +
 permalink: https://github.internet2.edu/internet2/iam-knowledge-bits/blob/main/connectors.adoc +
