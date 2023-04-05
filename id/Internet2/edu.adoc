@@ -36,5 +36,5 @@
 ** The current process for assigning MACE URNs provides a starting point model for such processes
 * There should be a Registrar responsible for Registry operations overall
 * Delegated admins may be assigned responsibilities for specific entry Types
-* Processes mush be reliable and timely
+* Processes must be reliable and timely
 
