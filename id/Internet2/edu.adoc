@@ -25,7 +25,7 @@
 ** Immutable
 * What should https://id.internet2.edu/ti resolve to?
 ** A home page with a navigable and foldable tree of registry contents
-* What should the unique identifier resolve to? 
+* What should each unique identifier (leaf) resolve to? 
 ** A populated instance of a defined data structure TBD
 
 * Open Issue: What should be included in the Entry data structure?
