@@ -20,8 +20,11 @@
 * Final fragment (after #) is an identifier of the type labeled by the parent node and must be unique within the scope of that parent
 ** E.g. https://id.internet2.edu/ti/urn#mace:osu.edu
 * All Registry URLs must be
+** Under a single entry point
 ** Resolvahle
 ** Immutable
+* What should https://id.internet2.edu/ti resolve to?
+** A home page with a navigable and foldable tree of registry contents
 * What should the unique identifier resolve to? 
 ** A populated instance of a defined data structure TBD
 
