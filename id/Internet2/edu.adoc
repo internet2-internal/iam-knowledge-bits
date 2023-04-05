@@ -1,3 +1,5 @@
+== Trust and Identity Registry of Namespaces and Identifiers
+
 ===== T&I namespaces and assigned identifiers belong to one of the following Types
 
 
