@@ -1,5 +1,5 @@
 ==== DevOps approach to Documentation: Options to consider
-- Intro to Evolveum Documentation Processes
+- Review Evolveum Documentation Processes
 - Asciidoc: https://asciidoc.org  
 - Antora: https://antora.org/ "multi-repository documentation site generator for tech writers writing in AsciiDoc"
 - Github Pages or Gitlab Pages (Auto Re-Publication on commit to repo)
