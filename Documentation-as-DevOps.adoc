@@ -7,7 +7,7 @@
 . Follow Antora guidance to create a pipeline to rebuild the site whenever content is added, edited, or deleted: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiB5IfittT-AhWVk4kEHR9zBwQQFnoECBcQAQ&url=https%3A%2F%2Fdocs.antora.org%2Fantora%2Flatest%2Fpublish-to-gitlab-pages%2F&usg=AOvVaw3vOCafAF8DhwsRqTQbeFcm
 
 ==== DevOps approach to Documentation: Options to consider
-- Review Evolveum Documentation Processes
+- Review Evolveum Documentation: https://docs.evolveum.com/, and their writing processes: https://docs.evolveum.com/about/writing-documentation/
 - Asciidoc: https://asciidoc.org  
 - Antora: https://antora.org/ "multi-repository documentation site generator for tech writers writing in AsciiDoc"
 - Github Pages or Gitlab Pages (Auto Re-Publication on commit to repo)
