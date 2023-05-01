@@ -6,3 +6,9 @@
 - https://pages.github.com, https://docs.gitlab.com/ee/user/project/pages/
 - Gitlab Demo ‘source’: https://gitlab.com/antora/demo 
 - Gitlab Demo published version: https://antora.gitlab.io/demo/docs-site/component-b/2.0/index.html
+
+==== One Option
+. Migrate existing content from Confluence XHTML to asciidoc: https://docs.asciidoctor.org/asciidoctor/latest/migrate/confluence-xhtml/ 
+. Create and edit new and existing files with asciidoc, push to a github repo
+. Create an Antora site to host the asciidoc files
+. Follow Antora guidance to create a pipeline to rebuild the site whenever content is added, edited, or deleted: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiB5IfittT-AhWVk4kEHR9zBwQQFnoECBcQAQ&url=https%3A%2F%2Fdocs.antora.org%2Fantora%2Flatest%2Fpublish-to-gitlab-pages%2F&usg=AOvVaw3vOCafAF8DhwsRqTQbeFcm
