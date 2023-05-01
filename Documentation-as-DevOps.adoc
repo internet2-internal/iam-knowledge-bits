@@ -1,0 +1,7 @@
+==== DevOps approach to Documentation: Options to consider
+- Intro to Evolveum Documentation Processes
+- Asciidoc 
+- Antora: Writing Evolveum Documentation
+- Gitlab Pages
+- Demo: ‘source’: https://gitlab.com/antora/demo 
+- Demo: published version: https://antora.gitlab.io/demo/docs-site/component-b/2.0/index.html
