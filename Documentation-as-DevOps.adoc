@@ -2,6 +2,7 @@
 - Intro to Evolveum Documentation Processes
 - Asciidoc: https://asciidoc.org/  
 - Antora: https://antora.org/ "multi-repository documentation site generator for tech writers writing in AsciiDoc"
-- Github Pages or Gitlab Pages
-- Gitlab Demo: ‘source’: https://gitlab.com/antora/demo 
-- Gitlab Demo: published version: https://antora.gitlab.io/demo/docs-site/component-b/2.0/index.html
+- Github Pages or Gitlab Pages (Auto Re-Publication on commit to repo)
+- https://pages.github.com, https://pages.github.com
+- Gitlab Demo ‘source’: https://gitlab.com/antora/demo 
+- Gitlab Demo published version: https://antora.gitlab.io/demo/docs-site/component-b/2.0/index.html
