@@ -8,13 +8,13 @@ _2023-05-14 13:48:53 outline of documentation tool recommendation_
 
 [cols=2*,stripes=odd]
 |===
-| *MARKDOWN* | *ASCIIDOC*
-2+|Basic text entry, editing, and preview
+^| *MARKDOWN* ^| *ASCIIDOC*
+2+^|*Basic text entry, editing, and preview*
 |Cell in column 1, row 3
 |Cell in column 2, row 3
-2+|Feature syntax
-|Cell in column 1, row 4
-|Cell in column 2, row 4
+2+^|*Feature syntax*
+| https://www.markdownguide.org/basic-syntax/
+| https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
 |===
 
 ===== 2nd
