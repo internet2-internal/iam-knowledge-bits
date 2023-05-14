@@ -1,4 +1,6 @@
 === docToolRec.adoc
+:hide-uri-scheme:
+
 - - -
 _2023-05-14 13:48:53 outline of documentation tool recommendation_
 
