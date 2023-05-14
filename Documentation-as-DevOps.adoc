@@ -19,5 +19,5 @@
 - https://pages.github.com, https://docs.gitlab.com/ee/user/project/pages/
 - Gitlab Demo ‘source’: https://gitlab.com/antora/demo 
 - Gitlab Demo published version: https://antora.gitlab.io/demo/docs-site/component-b/2.0/index.html
-- Jeff Sandberg, "I wish asciidoc was more popular: https://pdx.su/blog/2023-02-05-asciidoc-and-markdown/
+- Jeff Sandberg, "I wish asciidoc was more popular": https://pdx.su/blog/2023-02-05-asciidoc-and-markdown/
 
