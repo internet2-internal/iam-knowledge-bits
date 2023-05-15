@@ -30,7 +30,7 @@ What features of Confluence are used in our wiki content? Are there counterparts
 
 | Flavors and Standards
 | Markdown (MD) plus varieties: Github Flavored Markdown (GFM), GitLab Flavored Markdown (GLFM, based on https://commonmark.org/[CommonMark])
-| Asciidoc specification is governed by the Asciidoc Working Group under Eclipse
+| Asciidoc specification is governed by the https://asciidoc-wg.eclipse.org/[Asciidoc Working Group] under Eclipse
 
 |Publication process
 |Markdown -> Jekyll -> GitHub Pages +
