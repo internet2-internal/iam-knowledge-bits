@@ -4,7 +4,7 @@
 - - -
 _2023-05-14 13:48:53 Draft documentation tool option comparisons_
 
-==== I. Deliverables
+==== I. Main Deliverables
 
 . A documentation entry system with source files under version control
 . A process that creates a web accessible documentation site from the source repository
