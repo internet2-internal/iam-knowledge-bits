@@ -20,7 +20,7 @@ What features of Confluence are used in our wiki content? Are there counterparts
 |===
 ^| *FEATURE/ASPECT* ^|*MARKDOWN* ^| *ASCIIDOC*
 
-|Basic text entry, editing, preview, publishing, CI/CD
+|Basic text entry, editing, and preview
 |https://code.visualstudio.com/docs/languages/markdown[VS Code support for Markdown]
 |https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode[Asciidoc support for VS Code]
 
