@@ -12,7 +12,7 @@ _2023-05-14 13:48:53 Draft documentation tool option comparisons_
 
 ==== II. Requirements
 
-What features of Confluence are used in our wiki content? Are there counterparts in the other options?
+What features of Confluence are used in our wiki content? Are there counterparts in the other options under consideration?
 
 ==== III. Comparison of text entry, editing, preview, publication, and CI/CD tools: Markdown-based vs Asciidoc-based
 
