@@ -8,7 +8,7 @@ _2023-05-14 13:48:53 Draft documentation tool option comparisons_
 
 . A documentation entry system with source files under version control
 . A process that creates a web accessible documentation site from the source repository
-. A CI/CD pipeline that triggers the publication process on a push to the source repository
+. A CI/CD pipeline that triggers the re-publication process on a push to the source repository
 
 ==== II. Requirements
 
