@@ -37,7 +37,7 @@ What features of Confluence are used in our wiki content? Are there counterparts
 Markdown -> Jekyll -> GitLab Pages +
 Output: HTML, pdf, more via Pandoc
 |Asciidoc -> https://antora.org/[Antora] -> GitLab Pages +
-Asciidoc -> Antora -> Github Pages +
+Asciidoc -> Antora -> GitHub Pages +
 Output: HTML, pdf, Docbook, man pages, EPUB3, Reveal.js via Asciidoctor CLI +
 Multi-repository documentation sites via Antora
 
