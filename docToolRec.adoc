@@ -16,6 +16,7 @@ What features of Confluence are used in our wiki content? Are there counterparts
 
 ==== III. Static site generators as documentation substrate
 
+. MkDocs
 . GitHub Pages
 . GitLab Pages
 . Docusaurus
