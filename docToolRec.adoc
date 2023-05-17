@@ -27,6 +27,7 @@ Specific Known Requirements
 .. Bibliographies
 .. Callouts (e.g. NOTE, WARN...)
 .. Task list items
+.. Applicable site themes
 .. Support for common diagram styles (via Kroki)
 .. External file includes
 .. Host sites on GitHub Pages and GitLab
