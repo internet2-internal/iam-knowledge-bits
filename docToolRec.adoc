@@ -12,7 +12,7 @@ _2023-05-14 13:48:53 Draft documentation tool option comparisons_
 
 What features of Confluence are used in our wiki content? Are there counterparts in the other options under consideration?
 
-Specific Requirements
+Specific Known Requirements
 
 . A documentation entry system with source files under version control
 . A process that creates a web accessible documentation site from the source repository
