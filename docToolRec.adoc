@@ -29,6 +29,7 @@ Specific Known Requirements
 .. Task list items
 .. Support for common diagram styles (via Kroki)
 .. External file includes
+.. Host sites on GitHub Pages and GitLab
 .. Support for reader comments
 .. Support for user-defined macros
 .. Conditional markup
@@ -44,5 +45,3 @@ Specific Known Requirements
 . Docusaurus
 . Antora
 . Hugo
-
-
