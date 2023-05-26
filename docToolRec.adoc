@@ -38,4 +38,7 @@ Specific Known Requirements
 .. Renders typographic entities
 .. Emoji support
 
-==== III. 
+==== III. Example of an end-to-end documentation system
+. Hugo static site builder with Docsy theme: https://www.docsy.dev/docs/get-started/#setup-guides
+. Content in Github-flavored Markdown and/or Asciidoc
+. Publish to Github Pages
