@@ -8,6 +8,7 @@
 . Include support forPlanntUML, C4, and output from additional diagramming tools with an extension for kroki: https://kroki.io/
 . Trigger republication on commit using Github Actions
 
+---
 
 .Docsy and the Four Types of Documentation
 [width="70%",options="header"]
@@ -19,6 +20,7 @@
 | reference   | Reference  
 |=======
 
+---
 
 ==== Reference Materials
 - Evolveum documentation site: https://docs.evolveum.com
