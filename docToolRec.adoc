@@ -38,12 +38,4 @@ Specific Known Requirements
 .. Renders typographic entities
 .. Emoji support
 
-==== III. Static site generators as documentation substrate
-
-. MkDocs
-. Jekyll
-. GitHub Pages
-. GitLab Pages
-. Docusaurus
-. Antora
-. Hugo
+==== III. 
