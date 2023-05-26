@@ -1,4 +1,4 @@
-=== docToolRec.adoc
+=== DevOps Approach to Documentation
 :hide-uri-scheme:
 
 - - -
