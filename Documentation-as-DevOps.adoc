@@ -1,4 +1,4 @@
-=== Documentation-as-DevOps
+=== DevOps Approach to Documentation
 
 ==== Proposal
 
@@ -18,7 +18,7 @@
 |=======
 
 
-==== DevOps approach to Documentation: Reference Materials
+==== Reference Materials
 - Evolveum documentation site: https://docs.evolveum.com
 - Asciidoc: https://asciidoc.org  
 - Markdown: https://www.markdownguide.org/
