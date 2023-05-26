@@ -7,7 +7,7 @@
 . Create and edit new and existing files with mmarkdown or asciidoc, push to the site repo
 . Include support forPlanntUML, C4, and output from additional diagramming tools with an extension for kroki: https://kroki.io/
 
-The documentation branch of the Docsy example site follows the '4 kinds of documentation' model: https://documentation.divio.com/
+ The documentation branch of the Docsy example site follows the '4 kinds of documentation' model: https://documentation.divio.com/
 
 .Docsy and the Four Types of Documentation
 [width="70%",options="header"]
