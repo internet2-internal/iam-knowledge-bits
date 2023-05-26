@@ -39,7 +39,7 @@ Specific Known Requirements
 .. Emoji support
 
 ==== III. Example of an end-to-end documentation system
-. Hugo static site builder with Docsy theme: 
+. Hugo static site builder with Docsy module: 
 .. https://www.docsy.dev/docs/get-started/#setup-guides
 .. https://www.docsy.dev/docs/get-started/docsy-as-module/example-site-as-template/
 . Content in Github-flavored Markdown and/or Asciidoc
