@@ -1,0 +1,9 @@
+Static site generators as documentation substrate
+
+. MkDocs
+. Jekyll
+. GitHub Pages
+. GitLab Pages
+. Docusaurus
+. Antora
+. Hugo
