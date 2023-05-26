@@ -5,8 +5,9 @@
 . Review Evolveum Documentation: https://docs.evolveum.com/, and their writing processes: https://docs.evolveum.com/about/writing-documentation/, https://docs.evolveum.com/about/asciidoc/
 . Use Hugo static site builder with Docsy module: www.docsy.dev/docs/get-started/docsy-as-module/example-site-as-template/
 . Create and edit new and existing files with markdown or asciidoc, push to the site repo
-. Trigger republication on commit using Github Actions
 . Include support forPlanntUML, C4, and output from additional diagramming tools with an extension for kroki: https://kroki.io/
+. Trigger republication on commit using Github Actions
+
 
 .Docsy and the Four Types of Documentation
 [width="70%",options="header"]
