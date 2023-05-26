@@ -26,6 +26,7 @@
 - Docsy example site; https://example.docsy.dev/
 - Asciidoc: https://asciidoc.org  
 - Markdown: https://www.markdownguide.org/
+- Github Flavored Markdown: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 - Github Pages: https://pages.github.com (Auto Re-Publication on commit to repo)
 
 
