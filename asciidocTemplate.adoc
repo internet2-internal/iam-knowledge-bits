@@ -5,7 +5,7 @@ An example of a basic https://asciidoc.org[AsciiDoc] document.
 
 == Introduction
 
-A paragraph followed by an unordered list{empty}footnote:[AsciiDoc supports unordered, ordered, and description lists.]
+A paragraph followed by an unordered list{empty}
 
 [square]
 * item 1
