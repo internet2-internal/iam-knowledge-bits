@@ -5,9 +5,8 @@ An example of a basic https://asciidoc.org[AsciiDoc] document.
 
 == Introduction
 
-A paragraph followed by an unordered list{empty}
+A paragraph followed by an unordered list
 
-[square]
 * item 1
 * item 2
 * item 3
