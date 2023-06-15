@@ -1,0 +1,30 @@
+
+===== *midPoint*
+
+*- current mP integrations -*
+
+* LDAP
+
+* Grouper
+
+* Canvas
+
+* SaaS
+
+* ...
+
+*- planned fixes and enhancements for existing integrations -*
+
+* ...
+
+*- potential new integrations -*
+
+* ...
+
+*- gaps -*
+
+* ...
+
+*- other points to raise -*
+
+* ...
