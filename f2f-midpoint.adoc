@@ -9,22 +9,21 @@
 
 * Canvas
 
-* SaaS
+* Grafana/Loki 
+
+* 
 
 * ...
 
-*- planned fixes and enhancements for existing integrations -*
-
-* ...
 
 *- potential new integrations -*
 
-* ...
+*  Box, git, AD, AAD
 
-*- gaps -*
+* Google handled by TSG, not federated
 
-* ...
+* Sympa
 
-*- other points to mention -*
+* AWS Ident Ctr: SCIM 2; Gietz: Inbound to mP SCIM overlay
 
 * ...
