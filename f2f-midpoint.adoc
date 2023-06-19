@@ -1,0 +1,29 @@
+
+===== *MIDPOINT*
+
+*- current mP integrations -*
+
+* LDAP
+
+* Grouper
+
+* Canvas
+
+* Grafana/Loki 
+
+* 
+
+* ...
+
+
+*- potential new integrations -*
+
+*  Box, git, AD, AAD
+
+* Google handled by TSG, not federated
+
+* Sympa
+
+* AWS Ident Ctr: SCIM 2; Gietz: Inbound to mP SCIM overlay
+
+* ...

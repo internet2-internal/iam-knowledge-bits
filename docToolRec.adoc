@@ -1,55 +1,51 @@
-=== docToolRec.adoc
+=== DevOps Approach to Documentation
 :hide-uri-scheme:
 
 - - -
 _2023-05-14 13:48:53 Draft documentation tool option comparisons_
 
-==== I. Main Deliverables
+==== I. Introduction
 
-. A documentation entry system with source files under version control
-. A process that creates a web accessible documentation site from the source repository
-. A CI/CD pipeline that triggers the re-publication process on a push to the source repository
+TBD
 
 ==== II. Requirements
 
 What features of Confluence are used in our wiki content? Are there counterparts in the other options under consideration?
 
-==== III. Comparison of text entry, editing, preview, publication, and CI/CD tools: Markdown-based vs Asciidoc-based
+Specific Requirements
 
-[cols=3*,stripes=odd]
-|===
-^| *FEATURE/ASPECT* ^|*MARKDOWN* ^| *ASCIIDOC*
+. A documentation entry system with source files under version control
+. A process that creates a web accessible documentation site from the source repository
+. Triggering site re-publication process on a push to the source repository (CI/CD pipeline)
+. Support for one or more of the available markdown-based languages for document creation
+. Essential features
+.. Tables
+.. Liats, nested lists, bullet or numbered style
+.. Table of contents
+.. Definition lists
+.. Footnotes
+.. Bibliographies
+.. Callouts (e.g. NOTE, WARN...)
+.. Task list items
+.. Applicable site themes
+.. Support for common diagram styles (via Kroki)
+.. External file includes
+.. Support for user-defined macros
+.. Conditional markup
+.. Host sites on GitHub Pages and GitLab
+.. Support for reader comments
+.. Supports full-text search
+.. Renders typographic entities
+.. Emoji support
 
-|Basic text entry, editing, and preview
-|https://code.visualstudio.com/docs/languages/markdown[VS Code support for Markdown]
-|https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode[Asciidoc support for VS Code]
+==== III. Example of an end-to-end documentation system
+. Hugo static site builder with Docsy module: 
+.. https://www.docsy.dev/docs/get-started/docsy-as-module/example-site-as-template/
+. Content in Github-flavored Markdown and/or Asciidoc
+. Publish to Github Pages
 
-| Distinguishing features
-| Broad adoption, greater volume of published content, simple syntax for basic features, enhanced features available in various markdown flavors +
-| Complex tables, asides, definition lists, includes, sidebars, table of contents, live snippets from source code, anchors, in-file metadata, attribute/variable support, ifdef/ifndef for conditional inclusion 
-
-| Flavors and Standards
-| Markdown (MD) plus varieties: Github Flavored Markdown (GFM), GitLab Flavored Markdown (GLFM, based on https://commonmark.org/[CommonMark])
-| Asciidoc specification is governed by the https://asciidoc-wg.eclipse.org/[Asciidoc Working Group] under Eclipse
-
-|Publication process
-|Markdown -> Jekyll -> GitHub Pages +
-Markdown -> Jekyll -> GitLab Pages +
-Output: HTML, pdf, more via Pandoc
-|Asciidoc -> https://antora.org/[Antora] -> GitLab Pages +
-Asciidoc -> Antora -> GitHub Pages +
-Output: HTML, pdf, Docbook, man pages, EPUB3, Reveal.js via Asciidoctor CLI +
-Multi-repository documentation sites via Antora
-
-|CI/CD support
-|Jekyll to GitHub Pages via Github Actions; To GitLab pages via https://docs.gitlab.com/ee/user/markdown.html[GitLab Flavored Markdown] (based on Kramdown) +
-|Antora to GitLab Pages via .gitlab-ci.yml playbook; to GitHub pages via Github Actions with .nojekyll directive
-
-|Conversion between markdown and asciidoc
-|https://github.com/asciidoctor/kramdown-asciidoc[markdown to asciidoc]
-|https://github.com/opendevise/downdoc[asciidoc to markdown]
-
-|
-|HTML, pdf, Docbook, man pages, EPUB3, Reveal.js via Asciidoctor CLI 
-
-|===
+==== IV. Reference Materials
+- Evolveum documentation site: https://docs.evolveum.com
+- Asciidoc: https://asciidoc.org  
+- Markdown: https://www.markdownguide.org/
+- Github Pages: https://pages.github.com (Auto Re-Publication on commit to repo)
