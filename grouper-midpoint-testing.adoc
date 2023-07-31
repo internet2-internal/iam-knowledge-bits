@@ -9,9 +9,8 @@ This morning I will be importing /home/csprootuser/COmanageMatchSampleData/Match
 
 To create a large number of small groups, I’ll create groups based on the last three digits of the ‘natID’ attribute, a string formatted as a US social security number: xxxx-xx-abcd, so with this example natID, the user would be added to the group ‘ref:test:bcd’. resulting in up to 1000 groups.
 
-I've created a sudo-capable account for you so you can work with this data when/if you like. For now only the raw affiliation member files are available. I'll let you know when the testing setup is complete.
+I've created a sudo-capable account for Slavek so he can work with this data when/if you like. For now only the raw affiliation member files are available. I'll let you know when the testing setup is complete.
 
 ssh slavek@khazelton.workbench.incommon.org
-password is the usual midPoint one with '-!' appended.
 
 If you want to grab the zipped version, use sudo scp to bring over /home/csprootuser/COmanageMatchSampleData.tar.gz 
