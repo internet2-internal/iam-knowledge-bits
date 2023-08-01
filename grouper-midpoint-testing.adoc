@@ -27,7 +27,7 @@ _2023-07-31 10:59:07 setting up grouper / midpoint environment for large N group
 
 khazelton.workbench.incommon.org <- test platform
 
-*- With midPoint 4.6 -*
+==== With midPoint 4.6
 
 - copy data files to defined locations: 
 
@@ -66,7 +66,7 @@ into a midPoint organization, ‘test’.
 
 - Add LDAP accounts for each user (about 100000 users). 
 
-*- With Grouper -*
+==== With Grouper
 
 - Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
 
