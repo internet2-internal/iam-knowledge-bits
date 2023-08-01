@@ -8,7 +8,7 @@ Two sets of large csv files of test data are now available on khazelton.workbenc
 COmanageMatchSampleData.tar.gz
 ```
  
-Import +
+Import
 ```/home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
 ```
 and 
