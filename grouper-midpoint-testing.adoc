@@ -11,7 +11,11 @@ COmanageMatchSampleData.tar.gz
 Import 
  /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv and 
  /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
-into a midPoint organization, ‘test’. ProvisionLDAP accounts for each user (about 100000 users). I’ll then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: ref:test:hrms and ref:test:sis. 
+into a midPoint organization, ‘test’. ProvisionLDAP accounts for each user (about 100000 users) +
+Then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
+ ref:test:hrms 
+and 
+ ref:test:sis. 
 
 To create a large number of small groups, create groups based on the last three digits of the ‘natID’ attribute, a string formatted as a US social security number: xxxx-xx-abcd, so with this example natID, the user would be added to the group ‘ref:test:bcd’. resulting in up to 1000 groups.
 
