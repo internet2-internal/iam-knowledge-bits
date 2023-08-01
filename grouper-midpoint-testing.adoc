@@ -3,18 +3,22 @@ testGroups.adoc
 - - -
 _2023-07-31 08:25:11 midPoint-Grouper test plan for large groups and large number of small groups_
 
-Two sets of large csv files of test data are now available on khazelton.workbench.incommon.org in the gzipped file, +
+Two sets of large csv files of test data are now available on khazelton.workbench.incommon.org in the gzipped file,
+
 ```
 COmanageMatchSampleData.tar.gz
 ```
  
-Import
+- Import
 
-```/home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
+```
+/home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
 ```
 and 
- ```/home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
- ```
+
+```
+/home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
+```
 
 into a midPoint organization, ‘test’. ProvisionLDAP accounts for each user (about 40,000 users) +
 Then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
