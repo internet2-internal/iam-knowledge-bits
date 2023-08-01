@@ -20,7 +20,8 @@ and
 /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
 ```
 
-into a midPoint organization, ‘test’. ProvisionLDAP accounts for each user (about 40,000 users) +
+into a midPoint organization, ‘test’ +
+ProvisionLDAP accounts for each user (about 40,000 users) +
 Then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
  ref:test:hrms 
 and 
@@ -44,21 +45,24 @@ khazelton.workbench.incommon.org <- test platform
 
 - copy data files to defined locations: 
 
- cp /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
+```
+cp /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
 
- cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_server/container_files/csv/source-sis.csv +
+cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_server/container_files/csv/source-sis.csv
+```
 
 - Edit docker-compose.yml to bind these volumes to the container using +
 
- ...
- - type: bind 
-    source: ./midpoint_server/container_files/csv/source-sis.csv 
-    target: /opt/midpoint/csv/source-sis.csv 
- - type: bind
-    source: ./midpoint_server/container_files/csv/source-hrms.csv
-    target: /opt/midpoint/csv/source-hrms.csv
+```
+...
+- type: bind 
+   source: ./midpoint_server/container_files/csv/source-sis.csv 
+   target: /opt/midpoint/csv/source-sis.csv 
+- type: bind
+   source: ./midpoint_server/container_files/csv/source-hrms.csv
+   target: /opt/midpoint/csv/source-hrms.csv
  ...  
-
+```
 - Connect to the workbench instance using midPoint Studio
 
 - Model the resource definitions for hrms.csv and sis.csv on the existing workbench file +
