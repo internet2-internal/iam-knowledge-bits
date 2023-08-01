@@ -39,7 +39,7 @@ If you want to grab the zipped archive of all the .csv files, use
 - - -
 _2023-07-31 10:59:07 setting up grouper / midpoint environment for large N groups and large N memberships_
 
-khazelton.workbench.incommon.org <- test platform
+Assumes a test platform on a local workbench.incommon.org
 
 ==== With midPoint 4.6
 
@@ -65,13 +65,13 @@ cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_
 ```
 - Connect to the workbench instance using midPoint Studio
 
-- Model the resource definitions for hrms.csv and sis.csv on the existing workbench file +
+- Model the resource definitions for source-hrms.csv and source-sis.csv on the existing workbench file +
  kb-wb/objects/resources/SourceHRSystem.xml 
 naming them +
  kb-wb/objects/resources/SourceTestHrmsSystem.xml and +
  kb-wb/objects/resources/SourceTestSisSystem.xml
 
-- First line of .csv files should contain comma-delimited field names
+- The first line of .csv files should contain comma-delimited field names +
  sorid,given,surname,email,ph#,cntry-code,natID,occup,dept,RefID
 
 - Import the files below into the resources SourceTestHrmsSystem and SourceTestSisSystem
@@ -89,8 +89,9 @@ into a midPoint organization, ‘test’.
 
 - Use Grouper loader jobs with LDAP as a subject source +
 Put those users into two large reference groups: +
-ref:test:hrms and +
-ref:test:sis +
+ ref:test:hrms
+and +
+ ref:test:sis +
 
 - Create a large number of small groups based on the last three digits of the 
 ‘natID’ attribute, +
