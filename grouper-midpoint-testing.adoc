@@ -3,31 +3,12 @@ testGroups.adoc
 - - -
 _2023-07-31 08:25:11 midPoint-Grouper test plan for large groups and large number of small groups_
 
-Two sets of large csv files of test data are now available on khazelton.workbench.incommon.org in the gzipped file,
+- Two sets of large csv files of test data are now available on khazelton.workbench.incommon.org in the gzipped file,
 
 ```
 COmanageMatchSampleData.tar.gz
 ```
  
-- Import
-
-```
-/home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
-```
-and 
-
-```
-/home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
-```
-
-into a midPoint organization, ‘test’
-
-Provision LDAP accounts for each user (about 40,000 users) +
-Then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
- ref:test:hrms 
-and 
- ref:test:sis. 
-
 To create a large number of small groups, create groups based on the last three digits of the ‘natID’ attribute, a string formatted as a US social security number: xxxx-xx-abcd, so with this example natID, the user would be added to the group ‘ref:test:bcd’. resulting in up to 1000 groups.
 
 Create a sudo-capable account to work with this data. 
@@ -40,11 +21,11 @@ If you want to grab the zipped archive of all the .csv files, use
 - - -
 _2023-07-31 10:59:07 setting up grouper / midpoint environment for large N groups and large N memberships_
 
-Assumes a test platform on a local workbench.incommon.org
+- Createe a test platform on a local instance of the Workbench, 
 
 ==== With midPoint 4.6
 
-- copy data files to defined locations: 
+- copy csv files to defined locations: 
 
 ```
 cp /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
@@ -52,7 +33,7 @@ cp /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv Workbench/midpoint
 cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_server/container_files/csv/source-sis.csv
 ```
 
-- Edit docker-compose.yml to bind these volumes to the container using +
+- Edit docker-compose.yml to bind these volumes into the container using +
 
 ```
 ...
@@ -71,18 +52,37 @@ cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_
 naming them +
  kb-wb/objects/resources/SourceTestHrmsSystem.xml and +
  kb-wb/objects/resources/SourceTestSisSystem.xml
+ 
+- Import
 
-- The first line of .csv files should contain comma-delimited field names +
+```
+/home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
+```
+and 
+
+```
+/home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
+```
+
+into a midPoint organization, ‘test’
+
+Provision LDAP accounts for each user (about 40,000 users)
+
+Then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
+ ref:test:hrms 
+and 
+ ref:test:sis. 
+
+- The first line of .csv files should contain comma-delimited field names, for these test .csv files the field names are: +
  sorid,given,surname,email,ph#,cntry-code,natID,occup,dept,RefID
 
 - Import the files below into the resources SourceTestHrmsSystem and SourceTestSisSystem
  /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv and
  /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
 into a midPoint organization, ‘test’. 
+Adding LDAP accounts for each user (about 40,000 users). 
 
 - Run reconciliation on a sample user and verify correctness of midPoint objects
-
-- Add LDAP accounts for each user (about 100000 users). 
 
 ==== With Grouper
 
@@ -92,12 +92,12 @@ into a midPoint organization, ‘test’.
 Put those users into two large reference groups: +
  ref:test:hrms
 and +
- ref:test:sis +
+ ref:test:sis
 
 - Create a large number of small groups based on the last three digits of the 
 ‘natID’ attribute, +
-a string formatted as a US social security number: +
- xxxx-xx-abcd +
+which is a string formatted as a US social security number: +
+ xxxx-xx-abcd
 with this example natID, the user would be added to the group +
  ‘ref:test:bcd’
 
