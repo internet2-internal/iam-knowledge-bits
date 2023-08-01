@@ -84,6 +84,5 @@ with this example natID, the user would be added to the group +
 
 - Loading all records Will create up to 1000 groups.
 
-.
 
 - - -
