@@ -2,7 +2,7 @@ testGroups.adoc
 
 - - -
 
-grpr-mp.adoc
+=== grpr-mp.adoc
 
 2023-07-31 10:59:07 setting up grouper / midpoint environment for large N groups and large N memberships
 
