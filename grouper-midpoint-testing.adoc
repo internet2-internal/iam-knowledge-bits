@@ -11,13 +11,14 @@ Import
  /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
 into a midPoint organization, ‘test’. ProvisionLDAP accounts for each user (about 100000 users). I’ll then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: ref:test:hrms and ref:test:sis. 
 
-To create a large number of small groups, I’ll create groups based on the last three digits of the ‘natID’ attribute, a string formatted as a US social security number: xxxx-xx-abcd, so with this example natID, the user would be added to the group ‘ref:test:bcd’. resulting in up to 1000 groups.
+To create a large number of small groups, create groups based on the last three digits of the ‘natID’ attribute, a string formatted as a US social security number: xxxx-xx-abcd, so with this example natID, the user would be added to the group ‘ref:test:bcd’. resulting in up to 1000 groups.
 
-I've created a sudo-capable account for Slavek so he can work with this data when/if he likes. For now only the raw affiliation member files are available. I'll let you know when the testing setup is complete.
+Create a sudo-capable account to work with this data. 
 
-ssh slavek@khazelton.workbench.incommon.org
+ssh user@my.workbench.incommon.org
 
-If you want to grab the zipped version, use sudo scp to bring over /home/csprootuser/COmanageMatchSampleData.tar.gz 
+If you want to grab the zipped archive of all the .csv files, use 
+ sudo scp /home/csprootuser/COmanageMatchSampleData.tar.gz 
 
 - - -
 _2023-07-31 10:59:07 setting up grouper / midpoint environment for large N groups and large N memberships_
