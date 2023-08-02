@@ -1,39 +1,35 @@
 testGroups.adoc
 
 - - -
-_2023-07-31 08:25:11 midPoint-Grouper test plan for large groups and large number of small groups_
+_2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and large numbers of small groups_
 
-- Two sets of large csv files of test data are now available on khazelton.workbench.incommon.org in the gzipped file,
+==== Prerequisitea foe performance testing of midPoint - Grouper integration
 
+- Createe your own test platform on a local instance of the Workbench, for example __my__.workbench.incommon.org
+
+- Create a sudo-capable account for this host. The simplest way is to add the newly created user to the wheel group.
+
+- Connect to the Workbench host:
 ```
-COmanageMatchSampleData.tar.gz
+ssh me@__my__.workbench.incommon.org
 ```
- 
-To create a large number of small groups, create groups based on the last three digits of the ‘natID’ attribute, a string formatted as a US social security number: xxxx-xx-abcd, so with this example natID, the user would be added to the group ‘ref:test:bcd’. resulting in up to 1000 groups.
 
-Create a sudo-capable account to work with this data. 
-
-ssh user@my.workbench.incommon.org
-
-If you want to grab the zipped archive of all the .csv files, use 
- sudo scp /home/csprootuser/COmanageMatchSampleData.tar.gz 
-
-- - -
-_2023-07-31 10:59:07 setting up grouper / midpoint environment for large N groups and large N memberships_
-
-- Createe a test platform on a local instance of the Workbench, 
+- 40,000-record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. We have made two of them available as follows:
+```
+https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/hrms.csv +
+https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/sis.csv
+```
 
 ==== With midPoint 4.6
 
-- copy csv files to defined locations: 
+- download the provided test csv files and move them to the defined locations: 
 
 ```
-cp /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
-
-cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_server/container_files/csv/source-sis.csv
+cp hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
+cp sis.csv Workbench/midpoint_server/container_files/csv/source-sis.csv
 ```
 
-- Edit docker-compose.yml to bind these volumes into the container using +
+- Edit docker-compose.yml to bind these files into the container by adding the following to the existing list of bound volumes for midPoint +
 
 ```
 ...
@@ -47,25 +43,16 @@ cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_
 ```
 - Connect to the workbench instance using midPoint Studio
 
-- Model the resource definitions for source-hrms.csv and source-sis.csv on the existing workbench file +
- kb-wb/objects/resources/SourceHRSystem.xml +
+- Model the resource definitions for source-hrms.csv and source-sis.csv on the existing workbench file, +
+ {midPoint Studio workbench project}/objects/resources/SourceHRSystem.xml +
 naming them +
- kb-wb/objects/resources/SourceTestHrmsSystem.xml +
- kb-wb/objects/resources/SourceTestSisSystem.xml
+ {midPoint Studio workbench project}/objects/resources/SourceTestHrmsSystem.xml +
+ {midPoint Studio workbench project}/objects/resources/SourceTestSisSystem.xml
  
-==== Import the csv files below into the midPoint resources _SourceTestHrmsSystem_ and _SourceTestSisSystem_
+==== Import the csv files below into the newly defined midPoint resources, _SourceTestHrmsSystem_ and _SourceTestSisSystem_
 
-NOTE: The first line of .csv files should contain comma-delimited field names, for these test .csv files the field names are: +
+NOTE: The first line of these .csv files contains comma-delimited field names, for these test .csv files the field names are: +
  sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
-
-```
-/home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
-```
-and 
-
-```
-/home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
-```
 
 ==== ...into a midPoint organization, ‘test’
 
@@ -75,11 +62,11 @@ and
 
 - Run reconciliation on all the resource accounts
 
-==== With Grouper
+==== Switching over to  Grouper-side setup
 
 - Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
 
-Use Grouper loader jobs with LDAP as a subject source to put all the imported users into two large reference groups: 
+Use Grouper loader jobs with LDAP as a subject source to put all the imported users into one of two large reference groups of about 20,000 users each: 
  ref:test:hrms 
 and 
  ref:test:sis
@@ -88,7 +75,7 @@ and
 ‘uid' attribute, +
 which is a string formatted as a US social security number: +
  xxxx-xx-abcd
-with this example natID, the user would be added to the group +
+For example, with this example uid, the user would be added to the group +
  ‘ref:test:bcd’
 
 - Loading all records this way Will create up to 1000 groups with an average of around 40 members.
