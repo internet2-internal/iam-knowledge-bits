@@ -13,7 +13,7 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 
 - Connect to the Workbench host as the new user:
 ```
-ssh me@__my__.workbench.incommon.org
+ssh me@__my__.workbench.example.edu
 ```
 
 - 40,000-record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. We have initially made two of them available as follows:
