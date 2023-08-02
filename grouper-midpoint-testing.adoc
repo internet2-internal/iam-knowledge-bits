@@ -5,7 +5,7 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 
 ==== Prerequisitea foe performance testing of midPoint - Grouper integration
 
-- Createe your own test platform as a local instance of the Workbench, for example __my__.workbench.incommon.org
+- Createe your own test platform as a local instance of the Workbench, for example __my__.workbench.example.edu
 
 - SSH to the workbench host as user 'csprootuser'
 
