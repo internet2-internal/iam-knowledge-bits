@@ -48,9 +48,9 @@ cp /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv Workbench/midpoint_
 - Connect to the workbench instance using midPoint Studio
 
 - Model the resource definitions for source-hrms.csv and source-sis.csv on the existing workbench file +
- kb-wb/objects/resources/SourceHRSystem.xml 
+ kb-wb/objects/resources/SourceHRSystem.xml +
 naming them +
- kb-wb/objects/resources/SourceTestHrmsSystem.xml and +
+ kb-wb/objects/resources/SourceTestHrmsSystem.xml +
  kb-wb/objects/resources/SourceTestSisSystem.xml
  
 - Import
