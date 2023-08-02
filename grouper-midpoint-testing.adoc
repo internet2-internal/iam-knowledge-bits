@@ -68,11 +68,6 @@ and
 
 Provision LDAP accounts for each user (about 40,000 users)
 
-Then use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
- ref:test:hrms 
-and 
- ref:test:sis. 
-
 - The first line of .csv files should contain comma-delimited field names, for these test .csv files the field names are: +
  sorid,given,surname,email,ph#,cntry-code,natID,occup,dept,RefID
 
@@ -85,6 +80,11 @@ Adding LDAP accounts for each user (about 40,000 users).
 - Run reconciliation on a sample user and verify correctness of midPoint objects
 
 ==== With Grouper
+
+Use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
+ ref:test:hrms 
+and 
+ ref:test:sis
 
 - Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
 
