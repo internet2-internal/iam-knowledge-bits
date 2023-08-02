@@ -3,9 +3,9 @@ testGroups.adoc
 - - -
 _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and large numbers of small groups_
 
-==== Prerequisitea foe performance testing of midPoint - Grouper integration
+==== Prerequisites for performance testing of midPoint - Grouper integration
 
-- Createe your own test platform as a local instance of the Workbench, for example __my__.workbench.example.edu
+- Create your own test platform as a local instance of the Workbench, for example {my}.workbench.example.edu'
 
 - SSH to the workbench host as user 'csprootuser'
 
@@ -13,7 +13,7 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 
 - Connect to the Workbench host as the new user:
 ```
-ssh me@__my__.workbench.example.edu
+ssh me@{my}.workbench.example.edu
 ```
 
 - 40,000-record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. With thanks to the COmanage project, we have initially made two of them available as follows:
@@ -46,17 +46,17 @@ cp sis.csv  Workbench/midpoint_server/container_files/csv/source-sis.csv
 - Connect to the workbench instance using midPoint Studio
 
 - Model the resource definitions for source-hrms.csv and source-sis.csv on the existing workbench file, +
- {midPoint Studio workbench project}/objects/resources/SourceHRSystem.xml +
+ {midPoint Studio workbench project} /objects/resources/SourceHRSystem.xml +
 naming them +
- {midPoint Studio workbench project}/objects/resources/SourceTestHrmsSystem.xml +
- {midPoint Studio workbench project}/objects/resources/SourceTestSisSystem.xml
+ {midPoint Studio workbench project} /objects/resources/SourceTestHrmsSystem.xml
+ {midPoint Studio workbench project} /objects/resources/SourceTestSisSystem.xml
  
 ==== Import the csv files below into the newly defined midPoint resources, _SourceTestHrmsSystem_ and _SourceTestSisSystem_
 
-NOTE: The first line of these .csv files contains comma-delimited field names, for these test .csv files the field names are: +
- sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
-
-==== Import...into a midPoint organization, ‘test’
+NOTE: The first line of these .csv files contains comma-delimited field names,
+ for these test .csv files the field names are: sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
+ 
+==== Import into a midPoint organization, ‘test’
 
 - Provision LDAP accounts for each user (about 40,000 users)
 
