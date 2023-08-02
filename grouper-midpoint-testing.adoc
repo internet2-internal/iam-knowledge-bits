@@ -53,7 +53,10 @@ naming them +
  kb-wb/objects/resources/SourceTestHrmsSystem.xml +
  kb-wb/objects/resources/SourceTestSisSystem.xml
  
-==== Import the csv files...
+==== Import the csv files below into the midPoint resources _SourceTestHrmsSystem_ and _SourceTestSisSystem_
+
+NOTE: The first line of .csv files should contain comma-delimited field names, for these test .csv files the field names are: +
+ sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
 
 ```
 /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv
@@ -66,42 +69,29 @@ and
 
 ==== ...into a midPoint organization, ‘test’
 
-Provision LDAP accounts for each user (about 40,000 users)
-
-- The first line of .csv files should contain comma-delimited field names, for these test .csv files the field names are: +
- sorid,given,surname,email,ph#,cntry-code,natID,occup,dept,RefID
-
-- Import the files below into the resources SourceTestHrmsSystem and SourceTestSisSystem
- /home/csprootuser/COmanageMatchSampleData/Matched/hrms.csv and
- /home/csprootuser/COmanageMatchSampleData/Matched/sis.csv 
-into a midPoint organization, ‘test’. 
-Adding LDAP accounts for each user (about 40,000 users). 
+- Provision LDAP accounts for each user (about 40,000 users)
 
 - Run reconciliation on a sample user and verify correctness of midPoint objects
 
+- Run reconciliation on all the resource accounts
+
 ==== With Grouper
 
-Use Grouper loader jobs with LDAP as a subject source to put those users into two large reference groups: 
+- Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
+
+Use Grouper loader jobs with LDAP as a subject source to put all the imported users into two large reference groups: 
  ref:test:hrms 
 and 
  ref:test:sis
 
-- Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
-
-- Use Grouper loader jobs with LDAP as a subject source +
-Put those users into two large reference groups: +
- ref:test:hrms
-and +
- ref:test:sis
-
-- Create a large number of small groups based on the last three digits of the 
-‘natID’ attribute, +
+- To create a large number of small groups, take the last three digits of the 
+‘uid' attribute, +
 which is a string formatted as a US social security number: +
  xxxx-xx-abcd
 with this example natID, the user would be added to the group +
  ‘ref:test:bcd’
 
-- Loading all records Will create up to 1000 groups.
+- Loading all records this way Will create up to 1000 groups with an average of around 40 members.
 
 .
 
