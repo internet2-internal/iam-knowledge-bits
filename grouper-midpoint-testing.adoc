@@ -82,7 +82,7 @@ For example, with this example uid, the user would be added to the group +
 
 - Loading all records this way Will create up to 1000 groups with an average of around 40 members.
 
-==== Proceed to do performance testing in this prepared Workbench instance
+==== Proceed to do performance testing in this newly prepared Workbench instance
 
 .
 
