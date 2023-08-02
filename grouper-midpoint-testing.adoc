@@ -60,9 +60,9 @@ NOTE: The first line of these .csv files contains comma-delimited field names, f
 
 - Provision LDAP accounts for each user (about 40,000 users)
 
-- Run reconciliation on a sample user and verify correctness of midPoint objects
+- Import a sample user and verify the correctness of midPoint objects
 
-- Run reconciliation on all the resource accounts
+- Import all the resource accounts
 
 ==== Switching over to Grouper-side setup
 
