@@ -31,7 +31,7 @@ cp hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv
 cp sis.csv  Workbench/midpoint_server/container_files/csv/source-sis.csv
 ```
 
-- Edit docker-compose.yml to bind these files into the container by adding the following to the existing list of bound volumes for midPoint +
+- Edit Workbench/docker-compose.yml to bind these files into the container by adding the following to the existing list of bound volumes for midPoint +
 
 ```
 ...
@@ -43,7 +43,7 @@ cp sis.csv  Workbench/midpoint_server/container_files/csv/source-sis.csv
    target: /opt/midpoint/csv/source-hrms.csv
  ...  
 ```
-- Connect to the workbench instance using midPoint Studio
+- Connect to the workbench instance using _midPoint Studio_
 
 - Model the resource definitions for source-hrms.csv and source-sis.csv on the existing workbench file, +
  {midPoint Studio workbench project} /objects/resources/SourceHRSystem.xml +
