@@ -7,14 +7,16 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 
 - Createe your own test platform on a local instance of the Workbench, for example __my__.workbench.incommon.org
 
-- Create a sudo-capable account for this host. The simplest way is to add the newly created user to the wheel group.
+- SSH to the workbench host as user 'csprootuser'
 
-- Connect to the Workbench host:
+- Create a sudo-capable account for this host. The simplest way is to add a newly created user to the wheel group.
+
+- Connect to the Workbench host as the new user:
 ```
 ssh me@__my__.workbench.incommon.org
 ```
 
-- 40,000-record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. We have made two of them available as follows:
+- 40,000-record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. We have initially made two of them available as follows:
 ```
 https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/hrms.csv +
 https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/sis.csv
@@ -26,7 +28,7 @@ https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/sis.csv
 
 ```
 cp hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
-cp sis.csv Workbench/midpoint_server/container_files/csv/source-sis.csv
+cp sis.csv  Workbench/midpoint_server/container_files/csv/source-sis.csv
 ```
 
 - Edit docker-compose.yml to bind these files into the container by adding the following to the existing list of bound volumes for midPoint +
@@ -54,7 +56,7 @@ naming them +
 NOTE: The first line of these .csv files contains comma-delimited field names, for these test .csv files the field names are: +
  sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
 
-==== ...into a midPoint organization, ‘test’
+==== Import...into a midPoint organization, ‘test’
 
 - Provision LDAP accounts for each user (about 40,000 users)
 
@@ -62,7 +64,7 @@ NOTE: The first line of these .csv files contains comma-delimited field names, f
 
 - Run reconciliation on all the resource accounts
 
-==== Switching over to  Grouper-side setup
+==== Switching over to Grouper-side setup
 
 - Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
 
@@ -79,6 +81,8 @@ For example, with this example uid, the user would be added to the group +
  ‘ref:test:bcd’
 
 - Loading all records this way Will create up to 1000 groups with an average of around 40 members.
+
+==== Proceed to do performance testing in this prepared Workbench instance
 
 .
 
