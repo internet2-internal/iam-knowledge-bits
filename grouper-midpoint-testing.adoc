@@ -84,6 +84,6 @@ For example, with the above uid, the user would be added to the group _‘ref:te
 
 - Loading all records this way will create up to 1000 groups with an average of around 80 members.
 
-==== Proceed to performance testing in this newly prepared Workbench instance
+==== Proceed to performance testing with this newly prepared Workbench instance
 
 - - -
