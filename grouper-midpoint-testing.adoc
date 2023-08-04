@@ -45,7 +45,7 @@ cp sis.csv  Workbench/midpoint_server/container_files/csv/source-sis.csv
 ```
 - Connect to the workbench instance using _midPoint Studio_
 
-- Model the resource definitions for source-hrms and source-sis on the existing workbench file, +
+- Model the resource definitions for source-hrms and source-sis on the existing csv resource file, +
  {midPoint Studio workbench project} /objects/resources/SourceHRSystem.xml +
 naming them +
  {midPoint Studio workbench project} /objects/resources/SourceTestHrmsSystem.xml +
