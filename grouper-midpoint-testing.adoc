@@ -56,7 +56,7 @@ naming them +
 NOTE: The first line of these .csv files contains comma-delimited field names,
  for these test .csv files the field names are: sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
 
-==== Import into a midPoint organization, ‘test’
+==== Import into a midPoint organization, ‘Test’
 
 - Define the schema extensions needed for test HR and test SIS sources
 
