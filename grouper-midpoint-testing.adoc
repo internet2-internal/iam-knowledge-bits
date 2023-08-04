@@ -16,7 +16,7 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 ssh me@{my}.workbench.example.edu
 ```
 
-- 40,000-record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. With thanks to the COmanage project, we have initially made two of them available as follows:
+- 40,000+ record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. With thanks to the COmanage project, we have initially made two of them available as follows:
 ```
 https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/hrms.csv
 https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/sis.csv
@@ -60,7 +60,7 @@ NOTE: The first line of these .csv files contains comma-delimited field names,
 
 *- Additional Steps detailed below -*
 
-- Provision LDAP accounts for each user (about 40,000 users)
+- Provision LDAP accounts for each of the 40,000+ users
 
 - Import a sample user and verify the correctness of midPoint objects
 
@@ -70,7 +70,7 @@ NOTE: The first line of these .csv files contains comma-delimited field names,
 
 - Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
 
-Use Grouper loader jobs with LDAP as a subject source to put all the imported users into one of two large reference groups of about 20,000 users each: 
+Use Grouper loader jobs with LDAP as a subject source to put all the imported users into one of two large reference groups of something over 40,000 users each: 
  ref:test:hrms 
 and 
  ref:test:sis
@@ -82,7 +82,7 @@ which is a string formatted as a US social security number: +
 For example, with this example uid, the user would be added to the group +
  ‘ref:test:bcd’
 
-- Loading all records this way Will create up to 1000 groups with an average of around 40 members.
+- Loading all records this way Will create up to 1000 groups with an average of around 80 members.
 
 ==== Proceed to do performance testing in this newly prepared Workbench instance
 
