@@ -58,6 +58,8 @@ NOTE: The first line of these .csv files contains comma-delimited field names,
 
 ==== Import into a midPoint organization, ‘test’
 
+*- Additional Steps detailed below -*
+
 - Provision LDAP accounts for each user (about 40,000 users)
 
 - Import a sample user and verify the correctness of midPoint objects
@@ -84,6 +86,12 @@ For example, with this example uid, the user would be added to the group +
 
 ==== Proceed to do performance testing in this newly prepared Workbench instance
 
-.
+==== Steps to be inserted at appropriate points in the above process
+
+*- Define the schema extensions needed for test HR and test SIS sources -*
+
+*- Create assignments to LDAP and to the Test Org in the schema handling section of the HR and SIS resource definition -*
+
+*- Run the import and reconcile tasks on the HR and SIS resources -*
 
 - - -
