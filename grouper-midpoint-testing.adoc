@@ -9,7 +9,7 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 
 - SSH to the workbench host as user 'csprootuser'
 
-- Create a sudo-capable account for this host. The simplest way is to add a newly created user to the wheel group.
+- Create a sudo-capable account for this host. The simplest way is to create a new user and add them to the wheel group.
 
 - Connect to the Workbench host as the new user:
 ```
