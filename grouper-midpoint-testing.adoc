@@ -16,7 +16,7 @@ _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and l
 ssh me@{my}.workbench.example.edu
 ```
 
-- 40,000+ record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. With thanks to the COmanage project, we have initially made two of them available as follows:
+- Twenty-six 40,000+ record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. With thanks to the COmanage project, we have initially made two of them available as follows:
 ```
 https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/hrms.csv
 https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/sis.csv
