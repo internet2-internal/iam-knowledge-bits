@@ -79,7 +79,7 @@ and
 
 - To create a large number of small groups, take the last three digits of the 
 ‘uid' attribute, +
-which is a string formatted as a US social security number: _xxxx-xx-abcd_
+which is a string formatted as a US social security number: _xxxx-xx-abcd_ +
 For example, with this example uid, the user would be added to the group +
  ‘ref:test:bcd’
 
