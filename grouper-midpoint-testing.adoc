@@ -82,7 +82,7 @@ and
 which is a string formatted as a US social security number: _xxxx-xx-abcd_ +
 For example, with the above uid, the user would be added to the group _‘ref:test:bcd’_
 
-- Loading all records this way Will create up to 1000 groups with an average of around 80 members.
+- Loading all records this way will create up to 1000 groups with an average of around 80 members.
 
 ==== Proceed to performance testing in this newly prepared Workbench instance
 
