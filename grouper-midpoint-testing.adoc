@@ -3,7 +3,7 @@ testGroups.adoc
 - - -
 _2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and large numbers of small groups_
 
-==== Prerequisites for performance testing of midPoint - Grouper integration
+==== Setting up a performance testing environment for midPoint - Grouper integration
 
 - Create your own test platform as a local instance of the https://spaces.at.internet2.edu/display/TAPW/Build+the+TAP+Workbench+in+your+local+environment[Workbench], for example {my}.workbench.example.edu'
 
