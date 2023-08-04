@@ -51,7 +51,7 @@ naming them +
  {midPoint Studio workbench project} /objects/resources/SourceTestHrmsSystem.xml +
  {midPoint Studio workbench project} /objects/resources/SourceTestSisSystem.xml
  
-==== Import the csv files below into the newly defined midPoint resources, _SourceTestHrmsSystem_ and _SourceTestSisSystem_
+==== Import the csv files below into the newly defined midPoint resources, _Source: HRMS System (large N)_ and _Source: SIS System (large N)_
 
 NOTE: The first line of these .csv files contains comma-delimited field names,
  for these test .csv files the field names are: sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
