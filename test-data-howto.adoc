@@ -254,7 +254,7 @@ ls -la
 -rw-r--r-- 1 csprootuser csprootuser 8386727 Aug  5 22:54 source-sis.csv
 ```
 
-*- Wipe all existing Workbench images and files and rebuild from repo -*
+*- Wipe all existing Workbench images and files -*
 
 ```
 docker stop $(docker ps -a -q); docker rm $(docker ps -a -q); docker rmi $(docker images -q) --force; docker volume rm $(docker volume ls -q)
@@ -264,15 +264,16 @@ Replace downloaded ../csv with saved version
 
 Replace repo version of docker-compose.yml with saved version
 
-build and bring up the fresh Workbench
+*- Build and bring up the fresh Workbench -*
 ```
 docker-compose up --build -d
 ```
 
-Create a new (midpoint) project in midPoint Studio and edit the default configuration to point to the new Workbench host
+- Create a new (midpoint) project in midPoint Studio and edit the default configuration to point to the new Workbench host
 
 *- import source-sis-full.csv -*
 
+```
 *Schema mapping and extension attributes*
 
 CSV             MIDPOINT USER
@@ -291,8 +292,9 @@ refid           rid
 59614 (closed) Last object processed: 641-64-5552 +
 8/17/23, 3:22:57 PM - +
 8/17/23, 5:05:57 PM (01:42:59.164)
+```
 
-Import task incorporates synchronization process
+- The import task incorporates the synchronization process
 ---
 
 - - -
