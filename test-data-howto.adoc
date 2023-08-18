@@ -18,7 +18,6 @@ _2023-08-16 18:10:25 success importing a small sample of the csv SIS file_
 ```
 {Workbench Directory}/midpoint_server/container_files/mp-home/csv/hr.csv
 ```
-- Replace {Workbench Directory} in the template with the path of the Workbench folder 
 
 - Add the new .csv data file to the volume bind section of the midpoint_server segment of the docker-compose.yml file
 
