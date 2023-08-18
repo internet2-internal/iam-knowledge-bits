@@ -3,7 +3,8 @@
 _2023-08-16 18:10:25 Importing a small sample csv SIS file_
 
 *- CSV connector How-to: Bring a new resource into a Worbench instance -* +
-*- (example modified from The Book, Chapter 8, HR section) -*
+
+- (example modified from The Book, Chapter 8, HR section)
 
 - Start with the small csv resource definition from Chapter 8 of the Book
 
