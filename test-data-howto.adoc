@@ -309,10 +309,8 @@ Give all users the ldap-basic role which will provision all users into LDAP
 
 Have Grouper treat LDAP as its subject source and create HRMS and SIS Grouper groups with loader jobs
 
+Compare performance of LDAP subject source with a custom sql db table subject source
+
 Change groups and group memberships with Grouper and track the performance of the Grouper - midPoint connector
-
----
-
-
 
 ---
