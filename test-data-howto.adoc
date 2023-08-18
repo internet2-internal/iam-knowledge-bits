@@ -297,5 +297,18 @@ refid           rid
 8/17/23, 5:05:57 PM (01:42:59.164)
 ```
 
-- The import task incorporates the synchronization process
+- The import task incorporates the synchronization process, so the sis records have created corresponding user records
+
+*- Next Steps -*
+
+Give all users the ldap-basic role which will provision all users into LDAP
+
+Have Grouper treat LDAP as its subject source and create HRMS and SIS Grouper groups with loader jobs
+
+Change groups and group memberships with Grouper and track the performance of the Grouper - midPoint connector
+
+---
+
+
+
 ---
