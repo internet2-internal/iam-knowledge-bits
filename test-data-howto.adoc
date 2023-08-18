@@ -270,7 +270,7 @@ Replace downloaded ../csv directory with saved version
 
 Replace repo version of docker-compose.yml with saved version
 
-*- Build and bring up the fresh Workbench 
+*- Build and bring up the fresh Workbench -*
 
 ```
 docker-compose up --build -d
