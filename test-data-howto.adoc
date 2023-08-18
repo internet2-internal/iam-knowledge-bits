@@ -199,6 +199,11 @@ _2023-08-16 18:10:25 success importing a small sample of the csv SIS file_
                     </expression>
                 </q:equal>
             </correlation>
+```
+
+- The rest of the synchronization element follows
+
+```
             <reaction>
                 <situation>linked</situation>
                 <synchronize>true</synchronize>
