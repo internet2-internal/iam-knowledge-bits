@@ -234,6 +234,9 @@ _2023-08-16 18:10:25 Importing a small sample csv SIS file_
     </synchronization>
 </resource>
 ```
+
+*- The resource definition file is now ready to upload with midPoint Studio -*
+
 - - -
 _2023-08-17 08:44:37 Import 50,000 users from  source-sis-full.csv_
 
