@@ -290,11 +290,11 @@ given           givenName
 surname         familyName
 email           emailAddress
 ph              telephoneNumber    
-cntry-code      cntryCode    
+cntry-code      ex-cntryCode    
 unid            uid
 occup           title 
 dept            orgUnit
-refid           rid
+refid           ex-refid
 
 59614 (closed) Last object processed: 641-64-5552 +
 8/17/23, 3:22:57 PM - +
