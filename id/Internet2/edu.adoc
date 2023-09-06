@@ -1,0 +1,40 @@
+== Initial Proposal for a Trust and Identity Registry of Namespaces and Identifiers
+
+===== T&I namespaces and assigned identifiers belong to one of the following Types
+
+
+* OIDs
+* URNs
+* URLs
+* Namespaces
+* Specs
+* Schema
+* Fed entities(?)
+
+===== Consolidated registry for the above
+
+
+* Construct a Trust and Identity registry tree, top level of which should be 'https://id.internet2.edu/ti'.  
+* Next path element under /ti is selected from the extensible controlled vocabulary:  oid', 'urn', 'url', 'namespace', 'spec', 'schema', 'fed?'
+** E.g.'https://id.internet2.edu/ti/urn'
+* Final fragment (after #) is an identifier of the type labeled by the parent node and must be unique within the scope of that parent
+** E.g. https://id.internet2.edu/ti/urn#mace:osu.edu
+* All Registry URLs must be
+** Under a single entry point
+** Resolvable
+** Immutable
+* What should https://id.internet2.edu/ti resolve to?
+** A home page with a navigable and foldable tree of registry contents
+* What should each unique identifier (leaf) resolve to? 
+** A populated instance of a defined data structure TBD
+
+* Open Issue: What should be included in the Entry data structure?
+
+====== Management of the Registry
+
+* There must be defined processes for assigning URLs of each Type
+** The current process for assigning MACE URNs provides a starting point model for such processes
+* There should be a Registrar responsible for Registry operations overall
+* Delegated admins may be assigned responsibilities for specific entry Types
+* Processes must be reliable and timely
+

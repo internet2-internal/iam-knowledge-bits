@@ -1,0 +1,89 @@
+testGroups.adoc
+
+- - -
+_2023-07-31 08:25:11 MidPoint-Grouper performance testing for large groups and large numbers of small groups_
+
+==== Setting up a performance testing environment for midPoint - Grouper integration
+
+- Create your own test platform as a local instance of the https://spaces.at.internet2.edu/display/TAPW/Build+the+TAP+Workbench+in+your+local+environment[Workbench], for example, {my}.workbench.example.edu'
+
+- SSH to the workbench host as user 'csprootuser'
+
+- Create a sudo-capable account for this host. The simplest way is to create a new user and add them to the wheel group.
+
+- Connect to the Workbench host as the new user:
+```
+ssh me@{my}.workbench.example.edu
+```
+
+- Twenty-six 40,000+ record csv files organized by affiliation were created by Benn Oshrin for COmange testing purposes. With thanks to the COmanage project, we have initially made two of them available as follows:
+```
+https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/hrms.csv
+https://github.internet2.edu/internet2/iam-use-cases/blob/main/Matched/sis.csv
+```
+
+==== With midPoint 4.6
+
+- download the provided test csv files and move them to the defined locations: 
+
+```
+cp hrms.csv Workbench/midpoint_server/container_files/csv/source-hrms.csv 
+cp sis.csv  Workbench/midpoint_server/container_files/csv/source-sis.csv
+```
+
+- Edit Workbench/docker-compose.yml to bind these files into the container by adding the following to the existing list of bound volumes for midPoint +
+
+```
+...
+- type: bind 
+   source: ./midpoint_server/container_files/csv/source-sis.csv 
+   target: /opt/midpoint/csv/source-sis.csv 
+- type: bind
+   source: ./midpoint_server/container_files/csv/source-hrms.csv
+   target: /opt/midpoint/csv/source-hrms.csv
+ ...  
+```
+- Connect to the workbench instance using _midPoint Studio_
+
+- Model the resource definitions for source-hrms and source-sis on the existing csv resource file, +
+ {midPoint Studio workbench project} /objects/resources/SourceHRSystem.xml +
+naming them +
+ {midPoint Studio workbench project} /objects/resources/SourceTestHrmsSystem.xml +
+ {midPoint Studio workbench project} /objects/resources/SourceTestSisSystem.xml
+ 
+==== Import the csv files below into the newly defined midPoint resources, _Source: HRMS System (large N)_ and _Source: SIS System (large N)_
+
+NOTE: The first line of these .csv files contains comma-delimited field names,
+ for these test .csv files the field names are: sorid, given, surname, email, ph#, cntry-code, uid, occup, dept, RefID
+
+==== Import into a midPoint organization, ‘Test’
+
+- Define the schema extensions needed for test HR and test SIS sources
+
+- Create assignments to LDAP and to the Test Org in the schema handling section of the HR and SIS resource definition
+
+- Run the import and reconcile tasks on the HR and SIS resources
+
+- Import a sample user and verify the correctness of midPoint objects
+
+- Import all the resource accounts
+
+==== Switching over to Grouper-side setup
+
+- Create a 'test' reference folder and create groups 'test:hrms' and 'test:sis' under it
+
+Use Grouper loader jobs with LDAP as a subject source to put all the imported users into one of two large reference groups of something over 40,000 users each: 
+ ref:test:hrms 
+and 
+ ref:test:sis
+
+- To create a large number of small groups, take the last three digits of the 
+‘uid' attribute, +
+which is a string formatted as a US social security number: _xxxx-xx-abcd_ +
+For example, with the above uid, the user would be added to the group _‘ref:test:bcd’_
+
+- Loading all records this way will create up to 1000 groups with an average of around 80 members.
+
+==== Proceed to performance testing with this newly prepared Workbench instance
+
+- - -

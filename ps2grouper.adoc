@@ -1,6 +1,6 @@
 
 ==== Grouper Data Integration with PeopleSoft  @ UNC Chapel Hill
-Ethan Kromhout, 2 Nov 2022
+Ethan Kromhout, 2 November 2022
 
 I wanted to talk about how our data currently gets from Peoplesoft to Grouper.
 There's maybe a story that I didn't include about how Grouper data gets indirectly to peoplesoft. But maybe I can comment about that at the end.
@@ -10,7 +10,7 @@ We've got three main paths the data goes through to get from from Peoplesoft to 
 The first path, the the largest and most complex, is our our homegrown Java app. We call it Directory Manager, but it's basically been
 the place where the business logic happens for deciding people's, affiliation states and things like that, and getting those things published out to, particularly, the OpenLDAP Directory, but also Active Directory.
 
-image::images/unc3flows.jpg[Directory Manager]
+image::images/unc3flows.jpg['The 3 paths from Peoplesoft to IAM infrastructure', width=700]
 
 So that path through Directory Manager includes our oldest integration, which is with Campus Solutions. We brought up Campus Solutions in 2009 well ahead of bringing up the HR And Finance modules. The integrations are messaging and the reason for those two different transports are that the original Campus Solutions integration was all messaging.
 
@@ -46,7 +46,7 @@ and it's doing SQL queries into any of the big towers along with some other data
 push those in the group or via the group or web services. So a lot of the roles that our PeopleSoft security folks create are useful in other applications besides just inside PeopleSoft, so they they function. As for
 proxies to other data that people might have access to because of the roles that they have. And and one of the Peoplesoft powers. So, for example, they can go to a data warehouse.
 
-image::images/uncInfMat.jpg[Informatica path]
+image::images/uncInfMat.jpg['Informatica path', width=700]
 
 Instead of having a separate role structure for the data warehouse the people self-security folks would rather just replicate those roles that they have, and people solve the Grouper, and then ! It can be queried, or L. That can be queried
 to retrieve that information about those roles. We also do use this for some special group that our Hcm. People need to keep track of, anyway. So an example that I off the top of my head is who's in a HIPAA-related department? So are you in a HIPAA covered entity?
@@ -62,7 +62,7 @@ A: I debated which way to point these arrows, but this is our SQL query, so that
 
 The third flow is just direct Grouper loader jobs that people saw from that group or a queries people. Probably the courses and course roles are the main use of these queries.
 
-image::/images/uncLoader.jpg[Grouper loader jobs]
+image::/images/uncLoader.jpg['Grouper loader job path', width=700]
 
 We do publish all of our courses out to Grouper each semester, and then break out
 the different roles inside the courses. So, student, faculty, primary

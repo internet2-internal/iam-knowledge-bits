@@ -1,0 +1,94 @@
+= midPoint Database Table Resource Definition How-to
+
+=== Walkthrough midPont UI Screenshots during DB table Resource Defintion
+
+
+.First page of resource definition
+
+image:/images/Screenshot 2023-02-23 at 14.03.59.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.03.59.png"]
+
+.Basic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+.Connector configuration (top half of page)
+
+image:/images/Screenshot 2023-02-23 at 14.05.48.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.48.png"]
+
+.Connector configuration (bottom half of page)
+
+image:/images/Screenshot 2023-02-23 at 14.06.48.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.06.48.png"]
+
+.Accounts tab 
+
+image:/images/Screenshot 2023-02-23 at 14.07.12.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.07.12.png"]
+
+XML version of resource definition
+
+image:/images/Screenshot 2023-02-23 at 14.55.33.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.55.33.png"][
+
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+Basiic tab
+
+image:/images/Screenshot 2023-02-23 at 14.05.13.png[
+"First page of resource definition",width=128,
+link="/images/Screenshot 2023-02-23 at 14.05.13.png"]
+
+
+
+
+
