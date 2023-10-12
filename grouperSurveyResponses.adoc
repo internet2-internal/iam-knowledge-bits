@@ -16,4 +16,4 @@ The above categories align fairly well with the responses to the "Improvement Pr
 
 Keep in mind creation and maintenance costs when formulating documentation guidelines
 
-*- Harvest Slack problem posed and solutions offered on Slack; Collect in a well-known documentation resource-*
+*- Harvest Slack problems posed and solutions offered on Slack; Collect in a well-known documentation resource -*
