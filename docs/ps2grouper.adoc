@@ -56,7 +56,7 @@ all of those are published. A group or many of them are then published to that t
 
 I should have said this before, but please interrupt with questions as we go along, because I know these paths are fairly divergent. 
 
-Q: So it's a really, really quick one about the diagram that you're showing that Are the arrows correct? Are you taking data from and from Fromatica and sending it to people talk? Or is it the other way?
+Q: So it's a really, really quick one about the diagram that you're showing that Are the arrows correct? Are you taking data from and from Informatica and sending it to people talk? Or is it the other way?
 
 A: I debated which way to point these arrows, but this is our SQL query, so that is Informatica reaching out to Peoplesoft with the SQL query and pulling data back.
 
