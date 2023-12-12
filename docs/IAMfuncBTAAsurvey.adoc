@@ -108,7 +108,7 @@
 
 ** Describe how the product handles de-provisioning of MFA (Authentication methods) after the user is no longer active and how do deal with re-provisioning when the same user returns? 
 
-==== Service Provisioning (3)
+==== Service Provisioning Category (3)
 - Provisioning/Reconciliation
  
 ** Describe how  does the product ensure that source and destination are in sync? 
