@@ -1,5 +1,6 @@
 
 === Identity Provisioning Category (1)
+
 ====== Identity Matching
 
 ** Does the product provide an identity matching service? 
@@ -182,7 +183,7 @@
 
 ** Does the product support a threshold to alert for large quantity of changes?
 
-=== Roles and Groups Category (5)+
+=== Roles and Groups Category (5)
 ====== Type of Roles/Groups
 ** Describe how the product support RBAC/ABAC/Groups models ? 
 

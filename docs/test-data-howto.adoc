@@ -1,4 +1,17 @@
 === test-data-how-to.adoc
+
+- - -
+_2024-01-09 19:52 picking up the large N group study on khazelton.workbench_
+
+import MBProMax:Downloads/alumni-meds-1.csv as resource 'alumni'
+or
+import MBProMax:/Users/kh/opt/opt.rec/kh-wb4/csv/source-hrms.csv
+
+set up target LDAP resource and define outbound mappings from alumni
+define this ldap as subject source and group source for Grouper
+
+sis resource definition: /Users/kh/opt/opt.rec/kh-wb4/objects/resources/SISlargeN.xml
+
 - - -
 _2023-08-16 18:10:25 Importing a small sample csv SIS file_
 

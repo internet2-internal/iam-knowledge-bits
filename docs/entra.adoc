@@ -1,0 +1,10 @@
+entra.adoc
+
+- - -
+_2024-01-10 17:08 M$ move to Entra as new name for AzureAD_
+
+https://itconnect.uw.edu/tools-services-support/it-systems-infrastructure/msinf/aad/apps/integration/[] <- Brian Arkills on Entra app integrations +
+https://itconnect.uw.edu/tools-services-support/it-systems-infrastructure/msinf/[] <- rich links to UDub MS materials +
+https://staff.washington.edu/barkills/[] <- presentations from 2000 to 2023 +
+
+
