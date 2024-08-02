@@ -1,1 +1,5 @@
-===== Modifying the Workbench so the HR source system and the Wordpress database shift from Mariadb to Postgres, Making Postgres the only needed database
+===== Modifying the Workbench so the HR source and the Wordpress shift from Mariadb to Postgres 
+
+This will make Postgres the only database in the Workbench
+
+
