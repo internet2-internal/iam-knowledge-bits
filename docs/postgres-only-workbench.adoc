@@ -3,6 +3,7 @@
 This will make Postgres the only database in the Workbench
 
 
+=== Prerequisites
 
 ==== From Zero to a Running Workbench Instance
 
