@@ -52,17 +52,17 @@ docker ps
    - source_mysql:/var/lib/mysql
    - source_data:/var/lib/mysqlmounted
 
-480: wordpress_server:
-  build: 
-    context: ./wordpress_server/
-  command: bash -c 'if [ ! -s /var/www/html/wp-config.php ];  then while ! nc -z  wordpress_data 3306 ; do echo waiting for mysql on wordpress_data to start; sleep 3; done;
+511:  wordpress_server:
+    build: 
+      context: ./wordpress_server/
+    command: bash -c 'if [ ! -s /var/www/html/wp-config.php ];  then while ! nc -z  ommand: bash -c 'if [ ! -s /var/www/html/wp-config.php ];  then while ! nc -z  wordpress_data 3306 ; do echo waiting for mysql on wordpress_data to start; 
 
-511: wordpress_data:
-  build: ./wordpress_data/
-  volumes:
-  - wordpress_data:/var/lib/mysql
+543: wordpress_data:
+       build: ./wordpress_data/
+       volumes:
+         - wordpress_data:/var/lib/mysql
 
-650: volumes:
+781: volumes:
   source_data:
   comanage_mysql:
   source_mysql:
@@ -82,7 +82,7 @@ docker ps
     volumes:
      - comanage_data:/var/lib/postgresql/data
 
-242: comanage_midpoint_data:
+261: comanage_midpoint_data:
     build: ./comanage_midpoint_data/
     environment:
       POSTGRES_USER: comanage_midpoint_loader
@@ -95,8 +95,8 @@ docker ps
     volumes:
      - comanage_midpoint_data:/var/lib/postgresql/data
 
-  282: midpoint_data:
-    image: postgres:13-alpine
+  333: midpoint_data:
+    image: postgres:16-alpine
     command: >
       rm -f /var/lib/postgresql/data/postmaster.pid ;
       docker-entrypoint.sh postgres
@@ -111,7 +111,7 @@ docker ps
      - db_init:/docker-entrypoint-initdb.d/
      - mp_pw:/opt/mp-pw
 
-324: midpoint_server:
+353: midpoint_server:
     build:
       context: ./midpoint_server/
     environment:
@@ -119,7 +119,7 @@ docker ps
     m_database_password.txt
      - MP_SET_midpoint_repository_jdbcUrl=jdbc:postgresql://midpoint_data:5432/midpoint
  
-432:  idp_ui_data:
+453:  idp_ui_data:
     image: postgres
     environment:
       POSTGRES_USER: shibui
